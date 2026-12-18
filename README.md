@@ -2,33 +2,49 @@
 
 **sonar-sre-night-patrol** is a local TypeScript patrol for one authorized Git repository. It inspects SonarQube Cloud, delegates a maintainability fix to headless Tirion, tests the candidate in a separate worktree, submits a candidate scan and writes a morning handover. Security hotspots go into the human-review queue. A maintainer decides whether to publish or merge each branch.
 
-## Start here
+## First, open the dashboard
 
-Use Linux with Git, `/usr/bin/flock`, Node 24.4 or a newer 24.x LTS patch, and npm. The runner expects this directory to be its own Git root with a committed baseline. The dashboard and adapter tests can run before cloud setup.
+Linux is the operating system running this workspace. Git keeps the project's history so Tirion can make a fix on its own branch. Node.js runs Cloak, and npm starts it. These tools and Tirion are already installed in the prepared Cloak workspace.
 
-```sh
-npm install
-npm --prefix frontend install
-cp .env.example .env
-npm test
-npm run test:omega
-npm run typecheck
-npm run build
-npm run dashboard
-```
+1. In VS Code, choose **File → Open Folder**, select the Cloak project, then choose **Terminal → New Terminal**. The terminal opens in that folder.
+2. Run this command to start the dashboard.
 
-The dashboard opens on the loopback address Vite prints. Its empty state is intentional. It polls a read-only local endpoint every 2.5 seconds for checkpoint state and the last 100 events. The activity tab supports filtering and pausing live updates. The handover tab displays the latest available report and offers a Markdown download. To serve a built dashboard locally with the same API, use `npm run dashboard:serve`. A static file host alone cannot read the laptop's patrol evidence.
+   ```sh
+   npm run dashboard
+   ```
 
-The package manifests pin the direct dependencies. Generate and commit both npm lockfiles on your first networked install, then use `npm ci` and `npm --prefix frontend ci` for reproducible clean installs.
+3. Keep that terminal open. Open the **Local** address it prints in your browser, usually `http://127.0.0.1:5173`. When you see **Night patrol** and **Awaiting patrol**, this step is complete. The numbers will appear after the first patrol.
 
-## Connect the tools
+The dashboard runs locally without an account or API key. Press **Ctrl+C** in that terminal when you want to stop it.
 
-1. Register a solo or team entry on WeMakeDevs and create a public, licensed GitHub repository when ready to publish. Review the files before the first commit, including any evidence that will be public. [Event and registration](https://www.wemakedevs.org/hackathons/nightshift)
-2. Import this repository into SonarQube Cloud with GitHub. Set `SONAR_ORGANIZATION`, `SONAR_PROJECT_KEY`, `SONAR_HOST_URL` and `SONAR_TOKEN` in the local `.env`. Use the origin for your project's region. The reading credential needs access to issues, hotspots, metrics and task status. The scanner needs Execute Analysis permission. A separate `SONAR_SCAN_TOKEN` can be supplied for it. Configure CI-based analysis when using the included GitHub Actions scan. In GitHub, put the read/scan credential for CI in the `SONAR_TOKEN` Actions secret and the organization, project key and optional host in Actions variables. Run the initial main analysis so triage has real data. [SonarQube Cloud](https://www.sonarsource.com/products/sonarqube/cloud/signup-free/) · [Cloud Web API](https://docs.sonarsource.com/sonarqube-cloud/appendices/web-api/)
-3. Install the **Tirion CLI** and **SonarScanner CLI** on PATH. Open Tirion, select the local Ollama provider and Build model, and connect its Vortex integration to the event project with `/config vortex`. Verify `tirion --version` and `sonar-scanner --version`. The fixer invokes `tirion --prompt` using an argument array, limits the editing scope to one source path, bounds its runtime, and records the transcript in the run directory. [Tirion headless mode](https://www.tirioncode.com/docs/automation/) · [Vortex](https://www.tirioncode.com/docs/vortex/) · [SonarScanner](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/scanners/sonarscanner-cli)
-4. Start Ollama and pull a local tool-capable model that fits your machine. Set `OMEGA_LOCAL_MODEL=ollama:<installed-tag>` and select the same model in Tirion. Test one edit before scheduling the night shift. Omega's Inspector and Reporter use the SDK, the Fixer uses Tirion, and measured checks supply the gate verdict. If specialist commentary times out, the report records its absence. A paid model subscription is unnecessary for this setup. [Tirion local models](https://www.tirioncode.com/docs/local-models/) · [Omega installation](https://docs.futureagi.com/docs/omega/get-started/installation/)
-5. Choose how to scan **local candidate branches**. With branch analysis enabled, leave `SONAR_CANDIDATE_PROJECT_KEY` empty. For a plan with main-only analysis, create a separate public candidate-analysis project in the same organization and set its key. Candidate scans will update that project's main analysis. The submission project's main gate comes from its own analysis. Keep the event gate unchanged. An unsupported scan is recorded as an error. [Sonar branch analysis](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/branch-analysis/branch-analysis/)
-6. Optional delivery uses `SLACK_WEBHOOK_URL` and/or `DISCORD_WEBHOOK_URL`. Setting a destination opts in to sending that cycle's digest there. Omit both for local-only reports. Credentials belong in the ignored `.env` file.
+**Starting from a fresh copy on another computer?** Open a terminal in its Cloak folder. Install Node.js 24.4 or a newer 24.x release with npm, then run `npm --prefix frontend ci` once before `npm run dashboard`. [Download Node.js](https://nodejs.org/en/download)
+
+## Publish from VS Code and run the first SonarQube Cloud check
+
+1. In VS Code, use **File → Open Folder** and select the `cloak` folder. Open **Source Control → Publish to GitHub** (also available in the Command Palette). Sign in, name the repository `sonar-sre-night-patrol`, choose **Public** for the hackathon, and publish `main`. VS Code creates the GitHub repository and pushes your local commit. [VS Code guide](https://code.visualstudio.com/docs/sourcecontrol/github)
+2. Sign in to **SonarQube Cloud** with GitHub, grant its GitHub App access to the Cloak repository, and import the project. Choose **GitHub Actions** as the analysis method. If automatic analysis is enabled, turn it off in the Sonar project under **Administration → Analysis Method**. The repository already contains the scan workflow. [SonarQube Cloud onboarding](https://docs.sonarsource.com/sonarqube-cloud/getting-started/github)
+3. Copy the **organization key** and **project key** shown by SonarQube Cloud. Create a Sonar token with **Execute Analysis** permission for that project. In the GitHub repository open **Settings → Secrets and variables → Actions** and add the values below. Use the Sonar token only in the secret field. [Sonar analysis parameters](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/analysis-parameters/parameters-not-settable-in-ui)
+
+   | GitHub tab | Name | Value |
+   | --- | --- | --- |
+   | Secrets | `SONAR_TOKEN` | The token generated by SonarQube Cloud |
+   | Variables | `SONAR_ORGANIZATION` | Organization key from SonarQube Cloud |
+   | Variables | `SONAR_PROJECT_KEY` | Project key from SonarQube Cloud |
+   | Variables | `SONAR_HOST_URL` | For a US project, enter `https://sonarqube.us`. The default is the EU service at `https://sonarcloud.io`. |
+
+4. In GitHub open **Actions → Cloak checks → Run workflow**, select **main**, and run it. The first push can occur before the keys exist. Run the workflow again after step 3 in that case. The **verify** job installs the locked dependencies, runs the tests and builds the dashboard. The **main-quality-gate** job sends the source and test coverage to SonarQube and waits for its verdict.
+5. Open the project's **Overview** in SonarQube Cloud. Confirm that the latest analysis is for the commit on `main`, then read its quality gate and findings. A failed gate gives you findings to work on. The GitHub-hosted scan runs independently of the local patrol and requires no scanner installation on your laptop.
+
+Register your entry separately on the [Night Shift event page](https://www.wemakedevs.org/hackathons/nightshift).
+
+## Run the live patrol on your machine
+
+From a fresh checkout, run `npm ci` and `npm --prefix frontend ci` in the project folder. Copy `.env.example` to `.env`, then enter the same SonarQube host and project keys. Set `SONAR_TOKEN` to a credential that can read issues, hotspots, metrics and analysis results. For patch scans, it also needs Execute Analysis permission, or you can supply a separate `SONAR_SCAN_TOKEN`. The local runner reads this file. GitHub Actions reads its own settings.
+
+1. Install **SonarScanner CLI** so you can run `sonar-scanner --version` in the terminal. You can keep the provider you already chose in Tirion for patch generation. Check `tirion --version`, then open Tirion and enter `/config vortex` to connect it to the event project. [Tirion headless mode](https://www.tirioncode.com/docs/automation/) · [Vortex](https://www.tirioncode.com/docs/vortex/) · [SonarScanner](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/scanners/sonarscanner-cli)
+2. If you want AI-written Inspector and Reporter notes, install Ollama, start it and run `ollama pull qwen3:1.7b` for the configured default model. The report still includes measured findings and test results if local commentary is unavailable. Test one edit with Tirion before scheduling the night shift. [Download Ollama](https://ollama.com/download) · [Omega installation](https://docs.futureagi.com/docs/omega/get-started/installation/)
+3. Choose how to scan **local candidate branches**. With branch analysis enabled, leave `SONAR_CANDIDATE_PROJECT_KEY` empty. For a plan with main-only analysis, create a separate public candidate-analysis project in the same organization and set its key. Candidate scans will update that project's main analysis. The submission project's main gate comes from its own analysis. Keep the event gate unchanged. An unsupported scan is recorded as an error. [Sonar branch analysis](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/branch-analysis/branch-analysis/)
+4. Optional delivery uses `SLACK_WEBHOOK_URL` and/or `DISCORD_WEBHOOK_URL`. Setting a destination opts in to sending that cycle's digest there. Omit both for local-only reports. Credentials belong in the ignored `.env` file.
 
 ## Run a patrol
 
@@ -66,6 +82,8 @@ The candidate branch stays local. A passing gate marks a patch for human review.
 - The candidate worktree is pinned to the starting revision. Start a new run after merging changes to patrol a new base. For busy projects, scope the source set and polling interval to the machine and available Sonar quota.
 
 ## Verification and submission
+
+The live runner uses Linux, Git, `/usr/bin/flock` (prevents two patrols running at once), and a committed starting point in the Cloak repository. For a full local check, run `npm test`, `npm run test:omega`, `npm run typecheck`, then `npm run build`. To view that build locally, run `npm run dashboard:serve`.
 
 `npm test` exercises Cloud API responses, pagination, gate correlation, five actual subprocess exits and resumptions, webhook acknowledgement loss, log parsing, and a disposable Git repository with fixture Tirion/scanner executables. `npm run test:omega` additionally runs the installed Omega graph, interrupts it, then resumes it in a fresh process. Fixture runs belong to automated tests and cannot be submitted as live evidence.
 

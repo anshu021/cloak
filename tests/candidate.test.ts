@@ -54,7 +54,7 @@ test("local patch, test and scanner adapters preserve main and reuse external re
   const run = newRun(
     {
       project: "p",
-      host: "https://sonarcloud.io",
+      host: "https://sonarqube.us",
       organization: "org",
       candidate: "",
       revision: git("rev-parse", "HEAD"),
@@ -94,9 +94,14 @@ test("local patch, test and scanner adapters preserve main and reuse external re
   );
   fake(
     "sonar-scanner",
-    "const fs=require('node:fs');if(process.argv[2]==='--version')process.exit(0);const meta=process.argv.find(a=>a.startsWith('-Dsonar.scanner.metadataFilePath=')).split('=')[1];fs.writeFileSync(meta,'ceTaskId=demo-task\\n');fs.appendFileSync(" +
-      JSON.stringify(join(evidence, "scanner.calls")) +
-      ",'1');",
+    [
+      "const fs = require('node:fs');",
+      "if (process.argv[2] === '--version') process.exit(0);",
+      "if (!process.argv.includes('-Dsonar.region=us')) process.exit(2);",
+      "const meta = process.argv.find(arg => arg.startsWith('-Dsonar.scanner.metadataFilePath=')).split('=')[1];",
+      "fs.writeFileSync(meta, 'ceTaskId=demo-task\\n');",
+      "fs.appendFileSync(" + JSON.stringify(join(evidence, "scanner.calls")) + ", '1');",
+    ].join("\n"),
   );
   const previous = process.env.PATH,
     oldToken = process.env.SONAR_TOKEN;

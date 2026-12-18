@@ -10,7 +10,6 @@ const fmt = (d: string | number) =>
     hour12: false,
   });
 const roles = ["Inspector", "Fixer", "Gatekeeper", "Gatekeeper", "Reporter"];
-const icons = ["◎", "⌁", "▤", "◇", "▧"];
 export function Dashboard() {
   const [data, setData] = useState<Snapshot>({ run: null, logs: [] });
   const [tab, setTab] = useState<Tab>("Overview");
@@ -63,11 +62,12 @@ export function Dashboard() {
   const entries = data.logs.filter((e) =>
     e.message.toLowerCase().includes(filter.toLowerCase()),
   );
+  const visibleLogs = tab === "Activity" ? entries : data.logs.slice(-4);
   const tiles = [
-    ["Open smells", run?.issues],
+    ["Code smells", run?.issues],
     ["Security hotspots", run?.hotspots],
     [
-      "Coverage",
+      "Test coverage",
       run?.metrics?.coverage === undefined
         ? undefined
         : run.metrics.coverage + "%",
@@ -78,29 +78,38 @@ export function Dashboard() {
     <div className="shell">
       <header>
         <div className="brand">
-          <span className="sigil" aria-hidden="true">
-            ◒
+          <span className="wordmark" aria-hidden="true">
+            <i />
+            <i />
+            <i />
           </span>
-          Cloak<span className="slash">/</span>
-          <span className="projectname">Night Patrol</span>
+          Cloak
         </div>
-        <div className="signal">
-          <i className={link === "live" ? "online" : ""} />
-          {link === "live" ? (auto ? "Live feed" : "Feed paused") : link}
-        </div>
+        <span className="projectname">sonar-sre-night-patrol</span>
+        <span className="signal" role="status">
+          <i className={link === "live" && auto ? "online" : ""} />
+          {link === "live"
+            ? auto
+              ? "Live feed"
+              : "Feed paused"
+            : link === "offline"
+              ? "Offline"
+              : "Connecting"}
+        </span>
       </header>
       <main>
         <div className="headline">
-          <div>
-            <p className="eyebrow">OPERATIONS CONSOLE</p>
-            <h1>
-              Night patrol<span>.</span>
-            </h1>
+          <div className="title-block">
+            <h1>Night patrol</h1>
+            <p className="patrol-state">{status}</p>
           </div>
-          <span className="status">
-            <i />
-            {status}
-          </span>
+          <div className="plot" aria-hidden="true">
+            <div className="range-rings">
+              {steps.map((step, i) => (
+                <i key={step} className={i < done ? "filled" : ""} />
+              ))}
+            </div>
+          </div>
         </div>
         <nav aria-label="Dashboard views">
           {(["Overview", "Activity", "Handover"] as const).map((t) => (
@@ -120,11 +129,13 @@ export function Dashboard() {
         )}
         {tab === "Overview" && (
           <>
-            <div className="grid metrics gap-3">
+            <div className="metrics">
               {tiles.map(([label, value]) => (
                 <article key={String(label)}>
                   <p>{label}</p>
-                  <strong>{value ?? "—"}</strong>
+                  <strong className={value == null ? "pending-value" : ""}>
+                    {value ?? "—"}
+                  </strong>
                 </article>
               ))}
             </div>
@@ -132,7 +143,14 @@ export function Dashboard() {
               <section className="panel pipeline">
                 <div className="panelhead">
                   <h2>Agent workflow</h2>
-                  <small>{done} / 5 STEPS</small>
+                  <span className="progress">
+                    <span className="progress-segments" aria-hidden="true">
+                      {steps.map((step, i) => (
+                        <i key={step} className={i < done ? "filled" : ""} />
+                      ))}
+                    </span>
+                    {done}/{steps.length} complete
+                  </span>
                 </div>
                 <ol>
                   {steps.map((s, i) => {
@@ -148,18 +166,27 @@ export function Dashboard() {
                         className={active ? "active" : i < done ? "done" : ""}
                       >
                         <span className="node" aria-hidden="true">
-                          {i < done ? "✓" : icons[i]}
+                          {i < done ? "✓" : i + 1}
                         </span>
                         <div>
                           <b>{s}</b>
                           <p>{roles[i]}</p>
                         </div>
                         <small>
-                          {i < done
-                            ? fmt(run!.completed[i])
-                            : active
-                              ? "ACTIVE"
-                              : "QUEUED"}
+                          {i < done ? (
+                            <time
+                              dateTime={run!.completed[i]}
+                              aria-label={
+                                "Completed at " + fmt(run!.completed[i])
+                              }
+                            >
+                              {fmt(run!.completed[i])}
+                            </time>
+                          ) : active ? (
+                            "In progress"
+                          ) : (
+                            "Queued"
+                          )}
                         </small>
                       </li>
                     );
@@ -182,7 +209,9 @@ export function Dashboard() {
                   ].map(([k, v]) => (
                     <div key={k}>
                       <dt>{k}</dt>
-                      <dd>{v ?? "—"}</dd>
+                      <dd className={v == null ? "pending-value" : ""}>
+                        {v ?? "—"}
+                      </dd>
                     </div>
                   ))}
                 </dl>
@@ -195,40 +224,50 @@ export function Dashboard() {
             <div className="panelhead">
               <h2>{tab === "Activity" ? "Activity log" : "Latest activity"}</h2>
               <div className="buttons">
-                <button onClick={() => setAuto(!auto)}>
+                <button onClick={() => setAuto((on) => !on)}>
                   {auto ? "Pause feed" : "Resume feed"}
                 </button>
                 <button onClick={() => setTick((t) => t + 1)}>Refresh</button>
               </div>
             </div>
             {tab === "Activity" && (
-              <label>
-                Filter events{" "}
+              <label className="filter">
+                Filter events
                 <input
+                  type="search"
                   value={filter}
                   onChange={(e) => setFilter(e.target.value)}
                   placeholder="Search messages"
                 />
               </label>
             )}
-            {(tab === "Activity" ? entries : data.logs.slice(-4)).length ? (
+            {visibleLogs.length ? (
               <ul>
-                {(tab === "Activity" ? entries : data.logs.slice(-4))
+                {visibleLogs
                   .slice()
                   .reverse()
                   .map((l, i) => (
                     <li key={i}>
-                      <time>{fmt(l.time)}</time>
+                      <time dateTime={l.time}>{fmt(l.time)}</time>
                       <span>{l.message}</span>
                     </li>
                   ))}
               </ul>
             ) : (
-              <p className="empty">
-                {data.logs.length
-                  ? "No matching events."
-                  : "No events recorded. Start a patrol to see timestamped activity here."}
-              </p>
+              <div className="empty">
+                {data.logs.length ? (
+                  "No events match your search."
+                ) : link === "offline" ? (
+                  "The feed is offline. Refresh to reconnect."
+                ) : !run && link === "live" ? (
+                  <>
+                    Start a patrol from your terminal to see events here.
+                    <code>npm run patrol -- --run</code>
+                  </>
+                ) : (
+                  "Waiting for the first event."
+                )}
+              </div>
             )}
           </section>
         )}
@@ -251,7 +290,7 @@ export function Dashboard() {
             {run?.report ? (
               <>
                 <pre>{run.report}</pre>
-                <p className="empty">
+                <p className="delivery">
                   {run.delivery?.join(" · ") || "Saved locally"}
                 </p>
               </>

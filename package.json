@@ -1,7 +1,7 @@
 {
   "name": "sonar-sre-night-patrol",
   "version": "0.1.0",
-  "description": "Cloak \u2022 checkpointed SonarQube night patrol",
+  "description": "Cloak • checkpointed SonarQube night patrol",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -19,12 +19,20 @@
     "test:coverage": "mkdir -p coverage && node --experimental-test-isolation=none --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test-coverage-include='src/**/*.ts' --test tests/*.test.ts"
   },
   "dependencies": {
-    "@future-agi/omega-core": "1.0.1",
-    "@future-agi/omega-sdk": "1.0.1",
-    "@future-agi/omega-memory": "1.0.1"
+    "@future-agi/omega-core": "^1.5.0",
+    "@future-agi/omega-memory": "^1.5.0",
+    "@future-agi/omega-sdk": "^1.5.0",
+    "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "@types/node": "24.3.0",
-    "typescript": "5.9.3"
-  }
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
+  },
+  "main": "index.ts",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": ""
 }

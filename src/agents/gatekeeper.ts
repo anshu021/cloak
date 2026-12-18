@@ -63,6 +63,7 @@ export async function verify(run: Run, sonar: Sonar): Promise<Gate> {
       "-Dsonar.scm.revision=" + run.ctx.patch!.sha,
       "-Dsonar.scanner.metadataFilePath=" + metadata,
     ];
+    if (run.host === "https://sonarqube.us") args.push("-Dsonar.region=us");
     if (!run.candidate) args.push("-Dsonar.branch.name=" + branch);
     if ((await command("sonar-scanner", ["--version"], tree)).code !== 0)
       throw Error("SonarScanner CLI is unavailable");

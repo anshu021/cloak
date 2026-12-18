@@ -2,6 +2,7 @@ name: Cloak checks
 on:
   push:
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -13,9 +14,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: if test -f package-lock.json; then npm ci; else npm install; fi
+      - run: npm ci
       - working-directory: frontend
-        run: if test -f package-lock.json; then npm ci; else npm install; fi
+        run: npm ci
       - run: npm run typecheck
       - run: npm run test:coverage
       - run: npm run test:omega
@@ -26,11 +27,29 @@ jobs:
           path: coverage/lcov.info
           if-no-files-found: error
   main-quality-gate:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: verify
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Check SonarQube Cloud settings
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_ORGANIZATION: ${{ vars.SONAR_ORGANIZATION }}
+          SONAR_PROJECT_KEY: ${{ vars.SONAR_PROJECT_KEY }}
+          SONAR_HOST_URL: ${{ vars.SONAR_HOST_URL || 'https://sonarcloud.io' }}
+        run: |
+          for setting in SONAR_TOKEN SONAR_ORGANIZATION SONAR_PROJECT_KEY; do
+            if [[ -z "${!setting}" ]]; then
+              echo "::error::Set $setting in Settings > Secrets and variables > Actions, then run Cloak checks again."
+              exit 1
+            fi
+          done
+          case "$SONAR_HOST_URL" in
+            https://sonarcloud.io) ;;
+            https://sonarqube.us) echo "SONAR_REGION=us" >> "$GITHUB_ENV" ;;
+            *) echo "::error::Set SONAR_HOST_URL to the EU or US SonarQube Cloud origin."; exit 1 ;;
+          esac
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0

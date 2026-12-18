@@ -11,7 +11,7 @@ import {
   type AgentWorkflowCheckpoint,
 } from "@future-agi/omega-core";
 import { runAgent } from "@future-agi/omega-sdk";
-import { createMemoryRecord, FileMemoryStore } from "@future-agi/omega-memory";
+import { FileMemoryStore } from "@future-agi/omega-memory";
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { evidenceDir, stateDir, checkpointFile } from "../paths.ts";
@@ -84,17 +84,17 @@ export async function cycle(run: Run, sonar: Sonar, killAt?: number) {
         );
         save(noteFile, note);
       }
-      const memoryId = run.id + "-" + run.cycle;
-      await memory.put({
-        ...createMemoryRecord({
+      const cycleTag = run.id + "-" + run.cycle;
+      const notes = await memory.list("user", { identity: { ownerId: "cloak" } });
+      if (!notes.some((record) => record.tags.includes(cycleTag))) {
+        await memory.put({
           scope: "user",
           ownerId: "cloak",
           content: note || "Patrol complete",
-          tags: ["morning-handover"],
+          tags: ["morning-handover", cycleTag],
           importance: 0.5,
-        }),
-        id: memoryId,
-      });
+        });
+      }
       return await report(run, note);
     },
   ];
@@ -137,7 +137,7 @@ export async function runSteps(
     runtime,
     agents: [],
     onEvent: async (event) => {
-      if (event.kind === "workflow.checkpointed")
+      if (event.kind === "workflow.checkpointed" && event.checkpoint)
         saveOmega(run, event.checkpoint);
     },
   });
