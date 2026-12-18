@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.omega/
+.scannerwork/
+runs/*
+!runs/night-shift.log
+*.tsbuildinfo
