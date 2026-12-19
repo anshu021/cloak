@@ -1,8 +1,7 @@
-import { test } from "node:test";
+import { test, type TestContext } from "node:test";
 import { randomUUID } from "node:crypto";
 import assert from "node:assert/strict";
 import {
-  cpSync,
   mkdirSync,
   mkdtempSync,
   readFileSync,
@@ -12,13 +11,21 @@ import {
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { capture } from "./support/process.ts";
-import { root } from "../src/paths.ts";
+import { workspacePaths } from "../src/paths.ts";
+import { fix } from "../src/agents/fixer.ts";
+import { testCandidate, verify } from "../src/agents/gatekeeper.ts";
 import { newRun } from "../src/omega/checkpoint.ts";
 
-test("local patch, test and scanner adapters preserve main and reuse external receipts", async (t) => {
+test("candidate project scans stay separate from main", (t) =>
+  exerciseCandidate(t, "separate-project"));
+test("named branch scans reuse receipts and enforce patch limits", (t) =>
+  exerciseCandidate(t, ""));
+
+async function exerciseCandidate(t: TestContext, candidate: string) {
   const dir = mkdtempSync(join(tmpdir(), "cloak-adapters-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
-  cpSync(join(root, "src"), join(dir, "src"), { recursive: true });
+  const paths = workspacePaths(dir);
+  mkdirSync(join(dir, "src"));
   writeFileSync(
     join(dir, "package.json"),
     JSON.stringify({
@@ -55,9 +62,9 @@ test("local patch, test and scanner adapters preserve main and reuse external re
   const run = newRun(
     {
       project: "p",
-      host: "https://sonarqube.us",
+      host: candidate ? "https://sonarcloud.io" : "https://sonarqube.us",
       organization: "org",
-      candidate: "",
+      candidate,
       revision: git("rev-parse", "HEAD"),
     },
     0,
@@ -108,7 +115,9 @@ test("local patch, test and scanner adapters preserve main and reuse external re
     [
       "const fs = require('node:fs');",
       "if (process.argv[2] === '--version') process.exit(0);",
-      "if (!process.argv.includes('-Dsonar.region=us')) process.exit(2);",
+      "fs.writeFileSync(" +
+        JSON.stringify(join(evidence, "scan.json")) +
+        ", JSON.stringify(process.argv.slice(2)));",
       "const meta = process.argv.find(arg => arg.startsWith('-Dsonar.scanner.metadataFilePath=')).split('=')[1];",
       "fs.writeFileSync(meta, 'ceTaskId=demo-task\\n');",
       "fs.appendFileSync(" +
@@ -123,33 +132,49 @@ test("local patch, test and scanner adapters preserve main and reuse external re
   process.env.SONAR_TOKEN = "fixture";
   delete process.env.CLOAK_TIRION_LIMIT;
   try {
-    const { fix } = await import(join(dir, "src/agents/fixer.ts"));
-    const { testCandidate, verify } = await import(
-      join(dir, "src/agents/gatekeeper.ts")
-    );
-    run.ctx.patch = await fix(run);
+    run.ctx.patch = await fix(run, paths);
     assert.equal(run.ctx.patch?.state, "prepared");
-    assert.equal((await fix(run)).sha, run.ctx.patch?.sha);
+    assert.equal((await fix(run, paths)).sha, run.ctx.patch?.sha);
     assert.equal(git("rev-parse", "HEAD"), run.revision);
     assert.equal(git("branch", "--show-current"), "main");
-    run.ctx.tests = await testCandidate(run);
+    run.ctx.tests = await testCandidate(run, paths);
     assert.equal(run.ctx.tests?.state, "passed");
     const sonar = {
       gateForTask: async (id: string, p: string) => {
         assert.equal(id, "demo-task");
-        assert.equal(p, "p");
-        return { state: "OK", analysisId: "demo-analysis", detail: "fixture" };
+        assert.equal(p, candidate || run.project);
+        return {
+          state: "OK",
+          analysisId: "demo-analysis",
+          detail: "fixture",
+        };
       },
     };
-    assert.equal((await verify(run, sonar)).analysisId, "demo-analysis");
-    await verify(run, sonar);
+    assert.equal((await verify(run, sonar, paths)).analysisId, "demo-analysis");
+    const args: string[] = JSON.parse(
+      readFileSync(join(evidence, "scan.json"), "utf8"),
+    );
+    assert.deepEqual(
+      args.filter((a) => a.startsWith("-Dsonar.projectKey=")),
+      ["-Dsonar.projectKey=" + (candidate || run.project)],
+    );
+    assert.deepEqual(
+      args.filter((a) => a.startsWith("-Dsonar.branch.name=")),
+      candidate ? [] : ["-Dsonar.branch.name=" + run.ctx.patch.branch],
+    );
+    assert.equal(args.includes("-Dsonar.region=us"), !candidate);
+    assert.ok(args.includes("-Dsonar.scm.revision=" + run.ctx.patch.sha));
+    await verify(run, sonar, paths);
+    writeFileSync(join(evidence, "report-task.txt"), "taskId=missing\n");
+    assert.equal((await verify(run, sonar, paths)).state, "UNKNOWN");
     rmSync(join(evidence, "report-task.txt"));
-    assert.equal((await verify(run, sonar)).state, "UNKNOWN");
+    assert.equal((await verify(run, sonar, paths)).state, "UNKNOWN");
     rmSync(join(evidence, "patch.json"));
-    assert.equal((await fix(run)).state, "review");
+    assert.equal((await fix(run, paths)).state, "review");
     assert.equal(readFileSync(join(evidence, "tirion.calls"), "utf8"), "1");
     assert.equal(readFileSync(join(evidence, "scanner.calls"), "utf8"), "1");
 
+    if (candidate) return;
     const usage = join(dir, ".omega", "tirion-attempts.json");
     const nextCycle = { ...run, cycle: 2 };
     const nextRun = {
@@ -157,28 +182,55 @@ test("local patch, test and scanner adapters preserve main and reuse external re
       id: randomUUID(),
       ctx: { triage: run.ctx.triage },
     };
-    assert.match((await fix(nextRun)).detail, /five-hour limit/);
+    assert.match((await fix(nextRun, paths)).detail, /five-hour limit/);
     writeFileSync(
       usage,
       JSON.stringify([{ run: run.id, started: Date.now() - 6 * 3600000 }]),
     );
     assert.match(
-      (await fix(nextCycle)).detail,
+      (await fix(nextCycle, paths)).detail,
       /limit reached for this patrol/,
     );
     process.env.CLOAK_TIRION_LIMIT = "0";
-    assert.equal((await fix(nextRun)).state, "skipped");
+    assert.equal((await fix(nextRun, paths)).state, "skipped");
+    process.env.CLOAK_TIRION_LIMIT = "-1";
+    assert.match(
+      (await fix(nextRun, paths)).detail,
+      /Invalid CLOAK_TIRION_LIMIT/,
+    );
     delete process.env.CLOAK_TIRION_LIMIT;
+    for (const invalid of ["null", "[null]", '[{"started":1}]', "{}"]) {
+      writeFileSync(usage, invalid);
+      assert.match(
+        (await fix(nextRun, paths)).detail,
+        /Invalid Tirion usage history/,
+      );
+    }
+    writeFileSync(usage, "[");
+    assert.match(
+      (await fix(nextRun, paths)).detail,
+      /Cannot read Tirion usage history/,
+    );
+    assert.equal(readFileSync(join(evidence, "tirion.calls"), "utf8"), "1");
+    assert.equal(readFileSync(usage, "utf8"), "[");
+    rmSync(usage);
     nextRun.ctx.triage!.selected!.message = "simulate cutoff";
-    const stopped = await fix(nextRun);
+    const stopped = await fix(nextRun, paths);
     assert.equal(stopped.state, "review");
     assert.match(stopped.detail, /Tirion exited 1/);
     assert.equal(git("rev-parse", stopped.branch!), run.revision);
+    assert.match(readFileSync(paths.logFile, "utf8"), /Tirion exited 1/);
     assert.equal(
-      (await testCandidate({ ...nextRun, ctx: { patch: stopped } })).state,
+      (await verify({ ...nextRun, ctx: { patch: stopped } }, sonar, paths))
+        .state,
+      "SKIPPED",
+    );
+    assert.equal(
+      (await testCandidate({ ...nextRun, ctx: { patch: stopped } }, paths))
+        .state,
       "skipped",
     );
-    assert.equal((await fix({ ...nextRun, cycle: 2 })).state, "skipped");
+    assert.equal((await fix({ ...nextRun, cycle: 2 }, paths)).state, "skipped");
     assert.equal(readFileSync(join(evidence, "tirion.calls"), "utf8"), "11");
   } finally {
     if (oldLimit === undefined) delete process.env.CLOAK_TIRION_LIMIT;
@@ -187,4 +239,4 @@ test("local patch, test and scanner adapters preserve main and reuse external re
     if (oldToken === undefined) delete process.env.SONAR_TOKEN;
     else process.env.SONAR_TOKEN = oldToken;
   }
-});
+}

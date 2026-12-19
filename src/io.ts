@@ -40,8 +40,13 @@ export function read<T>(file: string): T | undefined {
     ? (JSON.parse(readFileSync(file, "utf8")) as T)
     : undefined;
 }
-export function log(run: Run, message: string, step = run.next) {
-  mkdirSync(dirname(logFile), { recursive: true });
+export function log(
+  run: Run,
+  message: string,
+  step = run.next,
+  file = logFile,
+) {
+  mkdirSync(dirname(file), { recursive: true });
   const entry = JSON.stringify({
     time: new Date().toISOString(),
     run: run.id,
@@ -49,7 +54,7 @@ export function log(run: Run, message: string, step = run.next) {
     step,
     message,
   });
-  const fd = openSync(logFile, "a", 0o600);
+  const fd = openSync(file, "a", 0o600);
   try {
     writeFileSync(fd, entry + "\n");
     fsyncSync(fd);

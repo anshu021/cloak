@@ -1,13 +1,13 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Gate, Run, TestResult } from "../types.ts";
-import { evidenceDir } from "../paths.ts";
+import { workspace } from "../paths.ts";
 import { read, save } from "../io.ts";
 import { command, git } from "../process.ts";
 import type { Sonar } from "../sonar/client.ts";
 import { location } from "./fixer.ts";
-async function candidate(run: Run) {
-  const { tree } = location(run);
+async function candidate(run: Run, paths: typeof workspace) {
+  const { tree } = location(run, paths);
   if (
     (await git(["rev-parse", "HEAD"], tree)) !== run.ctx.patch?.sha ||
     (await git(["status", "--porcelain"], tree))
@@ -15,14 +15,17 @@ async function candidate(run: Run) {
     throw Error("Candidate revision or worktree changed since patch creation");
   return tree;
 }
-export async function testCandidate(run: Run): Promise<TestResult> {
+export async function testCandidate(
+  run: Run,
+  paths = workspace,
+): Promise<TestResult> {
   if (run.ctx.patch?.state !== "prepared")
     return { state: "skipped", detail: "No prepared candidate" };
-  const dir = evidenceDir(run.id, run.cycle);
+  const dir = paths.evidenceDir(run.id, run.cycle);
   const file = join(dir, "tests.json");
   const previous = read<TestResult>(file);
   if (previous) return previous;
-  const tree = await candidate(run);
+  const tree = await candidate(run, paths);
   const manifest = JSON.parse(readFileSync(join(tree, "package.json"), "utf8"));
   const args = manifest.scripts?.["test:coverage"]
     ? ["run", "test:coverage"]
@@ -38,15 +41,19 @@ export async function testCandidate(run: Run): Promise<TestResult> {
   save(file, tests);
   return tests;
 }
-export async function verify(run: Run, sonar: Sonar): Promise<Gate> {
+export async function verify(
+  run: Run,
+  sonar: Pick<Sonar, "gateForTask">,
+  paths = workspace,
+): Promise<Gate> {
   if (run.ctx.tests?.state !== "passed")
     return {
       state: "SKIPPED",
       detail: "Candidate tests did not pass or no patch was available",
     };
-  const { branch } = location(run);
-  const tree = await candidate(run);
-  const dir = evidenceDir(run.id, run.cycle);
+  const { branch } = location(run, paths);
+  const tree = await candidate(run, paths);
+  const dir = paths.evidenceDir(run.id, run.cycle);
   const metadata = join(dir, "report-task.txt");
   const intent = join(dir, "scan-intent.json");
   const project = run.candidate || run.project;

@@ -1,23 +1,22 @@
 import { existsSync, lstatSync, realpathSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { command, git } from "../process.ts";
-import { root, stateDir, evidenceDir } from "../paths.ts";
+import { workspace } from "../paths.ts";
 import { log, read, save } from "../io.ts";
 import { safeSource } from "./inspector.ts";
 import type { Run, Patch } from "../types.ts";
 
-export function location(run: Run) {
+export function location(run: Run, paths = workspace) {
   return {
     branch: "cloak/" + run.id + "-" + run.cycle,
-    tree: join(stateDir, "trees", run.id + "-" + run.cycle),
+    tree: join(paths.stateDir, "trees", run.id + "-" + run.cycle),
   };
 }
 
 type Attempt = { run: string; started: number };
-const usageFile = join(stateDir, "tirion-attempts.json");
 const fiveHours = 5 * 60 * 60 * 1000;
 
-function checkTirionLimit(run: Run): Attempt[] | string {
+function checkTirionLimit(run: Run, usageFile: string): Attempt[] | string {
   const limit = Number(process.env.CLOAK_TIRION_LIMIT ?? 1);
   if (!Number.isSafeInteger(limit) || limit < 0)
     return "Invalid CLOAK_TIRION_LIMIT. Monitoring only.";
@@ -47,15 +46,15 @@ function checkTirionLimit(run: Run): Attempt[] | string {
   );
 }
 
-export async function fix(run: Run): Promise<Patch> {
+export async function fix(run: Run, paths = workspace): Promise<Patch> {
   const issue = run.ctx.triage?.selected;
   if (!issue)
     return {
       state: "skipped",
       detail: "No eligible unprocessed maintainability issue",
     };
-  const { tree, branch } = location(run);
-  const dir = evidenceDir(run.id, run.cycle);
+  const { tree, branch } = location(run, paths);
+  const dir = paths.evidenceDir(run.id, run.cycle);
   const intent = join(dir, "tirion-intent.json");
   const result = join(dir, "patch.json");
   const receipt = read<Patch>(result);
@@ -67,13 +66,17 @@ export async function fix(run: Run): Promise<Patch> {
       detail:
         "Interrupted Tirion invocation. Inspect the preserved branch and transcript.",
     };
-  const attempts = checkTirionLimit(run);
+  const usageFile = join(paths.stateDir, "tirion-attempts.json");
+  const attempts = checkTirionLimit(run, usageFile);
   if (typeof attempts === "string") {
-    log(run, attempts);
+    log(run, attempts, run.next, paths.logFile);
     return { state: "skipped", detail: attempts };
   }
   if (!existsSync(tree))
-    await git(["worktree", "add", "-b", branch, tree, run.revision], root);
+    await git(
+      ["worktree", "add", "-b", branch, tree, run.revision],
+      paths.root,
+    );
   if (
     (await git(["rev-parse", "HEAD"], tree)) !== run.revision ||
     (await git(["branch", "--show-current"], tree)) !== branch
@@ -137,7 +140,7 @@ export async function fix(run: Run): Promise<Patch> {
       : "Tirion exited " + execution.code + ". Inspect the private transcript.";
     const patch = review(detail);
     save(result, patch);
-    log(run, detail);
+    log(run, detail, run.next, paths.logFile);
     return patch;
   }
   let patch: Patch;
