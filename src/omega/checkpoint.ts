@@ -73,6 +73,7 @@ export async function performStep(
   Object.assign(run.ctx, context);
   if (
     n === 2 &&
+    run.ctx.patch?.state !== "skipped" &&
     run.ctx.triage?.selected &&
     !run.seen.includes(run.ctx.triage.selected.key)
   )

@@ -2,7 +2,7 @@ import { existsSync, lstatSync, realpathSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { command, git } from "../process.ts";
 import { root, stateDir, evidenceDir } from "../paths.ts";
-import { read, save } from "../io.ts";
+import { log, read, save } from "../io.ts";
 import { safeSource } from "./inspector.ts";
 import type { Run, Patch } from "../types.ts";
 
@@ -12,6 +12,41 @@ export function location(run: Run) {
     tree: join(stateDir, "trees", run.id + "-" + run.cycle),
   };
 }
+
+type Attempt = { run: string; started: number };
+const usageFile = join(stateDir, "tirion-attempts.json");
+const fiveHours = 5 * 60 * 60 * 1000;
+
+function checkTirionLimit(run: Run): Attempt[] | string {
+  const limit = Number(process.env.CLOAK_TIRION_LIMIT ?? 1);
+  if (!Number.isSafeInteger(limit) || limit < 0)
+    return "Invalid CLOAK_TIRION_LIMIT. Monitoring only.";
+  if (limit === 0) return "Tirion disabled for monitoring.";
+  let attempts: Attempt[];
+  try {
+    const stored = read<Attempt[]>(usageFile);
+    attempts = stored === undefined ? [] : stored;
+    if (
+      !Array.isArray(attempts) ||
+      !attempts.every(
+        (item) =>
+          Number.isSafeInteger(item?.started) && typeof item.run === "string",
+      )
+    )
+      return "Invalid Tirion usage history. Monitoring only.";
+  } catch {
+    return "Cannot read Tirion usage history. Monitoring only.";
+  }
+  const cutoff = Date.now() - fiveHours;
+  if (attempts.filter((attempt) => attempt.run === run.id).length >= limit)
+    return "Tirion limit reached for this patrol. Monitoring continues.";
+  if (attempts.filter((attempt) => attempt.started > cutoff).length >= limit)
+    return "Tirion five-hour limit reached. Monitoring continues.";
+  return attempts.filter(
+    (attempt) => attempt.run === run.id || attempt.started > cutoff,
+  );
+}
+
 export async function fix(run: Run): Promise<Patch> {
   const issue = run.ctx.triage?.selected;
   if (!issue)
@@ -32,6 +67,11 @@ export async function fix(run: Run): Promise<Patch> {
       detail:
         "Interrupted Tirion invocation. Inspect the preserved branch and transcript.",
     };
+  const attempts = checkTirionLimit(run);
+  if (typeof attempts === "string") {
+    log(run, attempts);
+    return { state: "skipped", detail: attempts };
+  }
   if (!existsSync(tree))
     await git(["worktree", "add", "-b", branch, tree, run.revision], root);
   if (
@@ -65,6 +105,8 @@ export async function fix(run: Run): Promise<Patch> {
   if ((await command("tirion", ["--version"], tree)).code !== 0)
     throw Error("Tirion CLI is unavailable");
   save(intent, { branch, base: run.revision, issue: issue.key });
+  // Reserve before launch under the patrol writer lock. Failed calls also count.
+  save(usageFile, [...attempts, { run: run.id, started: Date.now() }]);
   const execution = await command(
     "tirion",
     [
@@ -72,6 +114,12 @@ export async function fix(run: Run): Promise<Patch> {
       prompt,
       "--prompt-permission-mode",
       "fail-on-ask",
+      "--max-model-requests",
+      "6",
+      "--max-output-tokens",
+      "2048",
+      "--no-subagents",
+      "--no-memory-auto-save",
       "--timeout",
       "900",
     ],
@@ -83,6 +131,15 @@ export async function fix(run: Run): Promise<Patch> {
     branch,
     detail,
   });
+  if (execution.code !== 0) {
+    const detail = execution.timedOut
+      ? "Tirion timed out. Inspect the private transcript."
+      : "Tirion exited " + execution.code + ". Inspect the private transcript.";
+    const patch = review(detail);
+    save(result, patch);
+    log(run, detail);
+    return patch;
+  }
   let patch: Patch;
   const changed = (await git(["diff", "--name-only", "-z", run.revision], tree))
     .split("\0")
@@ -91,11 +148,7 @@ export async function fix(run: Run): Promise<Patch> {
     ["ls-files", "--others", "--exclude-standard", "-z"],
     tree,
   );
-  if (execution.code)
-    patch = review(
-      "Tirion exited " + execution.code + ". See the private transcript.",
-    );
-  else if (
+  if (
     (await git(["rev-parse", "HEAD"], tree)) !== run.revision ||
     (await git(["branch", "--show-current"], tree)) !== branch ||
     untracked ||

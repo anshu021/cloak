@@ -10,6 +10,7 @@
   },
   "scripts": {
     "patrol": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env index.ts",
+    "preflight": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/preflight.ts",
     "test": "node --experimental-test-isolation=none --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
     "dashboard": "npm --prefix frontend run dev",

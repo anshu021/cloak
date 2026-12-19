@@ -106,6 +106,7 @@ export async function report(run: Run, note = "") {
         "Cycle " + n,
         past.ctx.triage?.selected?.key ?? "no selected issue",
         past.ctx.patch?.branch ?? "no branch",
+        past.ctx.patch?.detail ?? "no patch details",
         "tests " + past.ctx.tests?.state,
         "gate " + past.ctx.gate?.state,
       ].join(" · "),

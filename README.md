@@ -46,6 +46,18 @@ From a fresh checkout, run `npm ci` and `npm --prefix frontend ci` in the projec
 3. Choose how to scan **local candidate branches**. With branch analysis enabled, leave `SONAR_CANDIDATE_PROJECT_KEY` empty. For a plan with main-only analysis, create a separate public candidate-analysis project in the same organization and set its key. Candidate scans will update that project's main analysis. The submission project's main gate comes from its own analysis. Keep the event gate unchanged. An unsupported scan is recorded as an error. [Sonar branch analysis](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/branch-analysis/branch-analysis/)
 4. Optional delivery uses `SLACK_WEBHOOK_URL` and/or `DISCORD_WEBHOOK_URL`. Setting a destination opts in to sending that cycle's digest there. Omit both for local-only reports. Credentials belong in the ignored `.env` file.
 
+## Check integration readiness
+
+Run the read-only preflight before a supervised patrol:
+
+```sh
+npm run preflight
+```
+
+It checks Node.js, Git, Tirion and SonarScanner availability, required Sonar settings, Sonar project/API access and the current main Quality Gate. It also checks candidate-analysis configuration, Omega package resolution, and access to the checkpoint directory. Optional Ollama and webhook settings are reported as PASS/WARN; optional integrations are never mandatory. Any mandatory FAIL returns exit code 1 with remediation guidance.
+
+Preflight does not start Tirion or Ollama model work, send prompts, run a Sonar scan, send webhooks, create `.omega`, or alter checkpoints or patrol evidence. It reads the Tirion build-role model and provider-profile configuration, then checks authentication status for that dynamically selected provider; it reports only whether the check passed and never prints the configuration or authentication response. SonarQube failures are classified into DNS, timeout, authentication, permission, and unavailable-project guidance without displaying sensitive response details.
+
 ## Run a patrol
 
 ```sh
@@ -56,6 +68,14 @@ npm run patrol -- --run --hours 6 --interval-minutes 15
 ```
 
 A bare run completes one five-step cycle. Run the crash exercise and the overnight evidence run separately. An incomplete checkpoint takes precedence over a fresh start. `--resume` on a completed patrol reports completion. A new `--run` after completion starts a new run ID. The writer lock exits with code 75 if another patrol is active. Keep the laptop awake and connected to power throughout a six-hour scheduled run.
+
+### Limit Tirion usage
+
+By default Cloak allows one Tirion patch attempt per patrol and one in any rolling five hours in this checkout. Both limits use `CLOAK_TIRION_LIMIT` in `.env`. Set it to `0` to monitor and report with patching disabled. A six-hour patrol with the default limit gets at most one attempt across the whole run. An empty triage costs no attempt.
+
+Each attempt requests a maximum of six model requests per turn, 2,048 output tokens per reply, and disables subagents. Input tokens and account usage vary. These limits apply only to the Fixer. Other sessions and services share your provider allowance independently. Tirion's API key option uses separate billing. [Tirion providers](https://www.tirioncode.com/docs/providers/)
+
+Cloak records attempts in `.omega/tirion-attempts.json` before launch, including failed or interrupted attempts. Keep this file across restarts. If the allowance is exhausted, monitoring continues and the handover explains the skipped patch. A nonzero Tirion exit leaves any partial edits in the isolated worktree for review. Run a supervised test before leaving the patrol unattended.
 
 The crash flag takes a step number from 1 to 5. Immediately before that step it logs `PROCESS TERMINATED FOR PULL-THE-PLUG TEST` and exits 1. Restart without the flag. The log includes `RESTORING FROM CHECKPOINT AT STEP X`. Each overnight cycle fetches fresh Sonar data and can select a previously unattempted issue. Polling deadlines are persisted. A final observation runs at or after the monitoring deadline. The heartbeat and real operation timestamps make interruptions visible.
 
