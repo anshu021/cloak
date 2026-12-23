@@ -1,0 +1,1161 @@
+{"time":"2026-12-23T12:27:13.606Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":1,"message":"Patrol started"}
+{"time":"2026-12-23T12:27:16.075Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:27:17.964Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:27:17.972Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:27:17.977Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:27:17.984Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:27:17.988Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:27:17.995Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:27:18.000Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:27:18.007Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:27:20.762Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:27:20.995Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:28:21.011Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:29:21.067Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:30:21.073Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:31:21.110Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:32:21.009Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":1,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:32:21.032Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:32:21.807Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:32:21.814Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:32:21.818Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:32:21.825Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:32:21.830Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:32:21.837Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:32:21.841Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:32:21.851Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:32:24.361Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:32:24.633Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:33:24.648Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:34:24.710Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:35:24.715Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:36:24.778Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:37:24.648Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":2,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:37:24.658Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:37:25.890Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:37:25.896Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:37:25.899Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:37:25.902Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:37:25.905Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:37:25.909Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:37:25.913Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:37:25.916Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:37:28.328Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:37:28.557Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:38:28.572Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:39:28.609Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:40:28.616Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:41:28.679Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:42:28.569Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":3,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:42:28.578Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:42:29.520Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:42:29.524Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:42:29.526Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:42:29.529Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:42:29.532Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:42:29.535Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:42:29.538Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:42:29.541Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:42:31.577Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:42:31.599Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:43:31.612Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:44:31.639Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:45:31.649Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:46:31.709Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:47:31.610Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":4,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:47:31.624Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:47:32.363Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:47:32.368Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:47:32.372Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:47:32.377Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:47:32.381Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:47:32.387Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:47:32.391Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:47:32.397Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:47:34.856Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:47:34.894Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:48:34.909Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:49:34.976Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:50:34.982Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:51:35.045Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:52:34.906Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":5,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:52:34.919Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:52:35.949Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:52:35.954Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:52:35.958Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:52:35.964Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:52:35.968Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:52:35.973Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:52:35.977Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:52:35.986Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:52:38.752Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:52:38.775Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:53:38.787Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:54:45.964Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:55:55.113Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:56:55.174Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:57:38.787Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":6,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:57:38.800Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:57:39.475Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:57:39.480Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:57:39.484Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:57:39.488Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:57:39.491Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:57:39.498Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:57:39.502Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:57:39.506Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:57:42.605Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:57:42.650Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:58:42.666Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T12:59:42.727Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:00:42.732Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:01:42.746Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:02:42.663Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":7,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:02:42.676Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:02:43.103Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:02:43.109Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:02:43.112Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:02:43.115Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:02:43.118Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:02:43.122Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:02:43.125Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:02:43.128Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:02:45.308Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:02:45.332Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:03:45.345Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:04:45.391Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:05:45.394Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:06:45.411Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:07:45.344Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":8,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:07:45.358Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:07:47.100Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:07:47.106Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:07:47.110Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:07:47.115Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:07:47.119Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:07:47.126Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:07:47.131Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:07:47.140Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:07:49.776Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:07:49.799Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:08:49.812Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:09:49.858Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:10:49.863Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:11:49.926Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:12:49.811Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":9,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:12:49.825Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:12:50.492Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:12:50.496Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:12:50.499Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:12:50.502Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:12:50.504Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:12:50.508Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:12:50.510Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:12:50.513Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:12:52.678Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:12:52.699Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:13:52.713Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:14:52.755Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:15:52.759Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:16:52.821Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:17:52.712Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":10,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:17:52.724Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:17:53.530Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:17:53.536Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:17:53.539Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:17:53.545Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:17:53.548Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:17:53.554Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:17:53.558Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:17:53.565Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:17:55.622Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:17:55.644Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:18:55.656Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:19:55.722Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:20:55.732Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:21:55.741Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:22:55.655Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":11,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:22:55.662Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:22:56.269Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:22:56.272Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:22:56.274Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:22:56.277Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:22:56.279Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:22:56.282Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:22:56.284Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:22:56.286Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:22:59.601Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:22:59.624Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:23:59.638Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:24:59.660Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:25:59.663Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:26:59.723Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:27:59.636Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":12,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:27:59.644Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:28:00.460Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:28:00.466Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:28:00.469Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:28:00.475Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:28:00.479Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:28:00.484Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:28:00.488Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:28:00.495Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:28:03.301Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:28:03.324Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:29:03.339Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:30:03.388Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:31:03.395Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:32:03.402Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:33:03.334Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":13,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:33:03.342Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:33:04.081Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:33:04.086Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:33:04.090Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:33:04.095Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:33:04.099Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:33:04.104Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:33:04.108Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:33:04.113Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:33:07.472Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:33:07.503Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:34:07.516Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:35:07.576Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:36:07.583Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:37:07.651Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:38:07.515Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":14,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:38:07.529Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:38:08.058Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:38:08.064Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:38:08.068Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:38:08.073Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:38:08.077Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:38:08.082Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:38:08.088Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:38:08.094Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:38:11.224Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:38:11.252Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:39:11.268Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:40:11.331Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:41:11.337Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:42:11.401Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:43:11.265Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":15,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:43:11.277Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:43:11.891Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:43:11.896Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:43:11.900Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:43:11.905Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:43:11.909Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:43:11.916Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:43:11.920Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:43:11.927Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:43:14.667Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:43:14.691Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:44:14.705Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:45:14.715Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:46:14.721Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:47:14.773Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:48:14.704Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":16,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:48:14.721Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:48:15.314Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:48:15.318Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:48:15.321Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:48:15.324Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:48:15.327Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:48:15.330Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:48:15.332Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:48:15.335Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:48:17.990Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:48:18.028Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:49:18.041Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:50:18.091Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:51:18.097Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:52:18.159Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:53:18.041Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":17,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:53:18.053Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:53:18.809Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:53:18.815Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:53:18.819Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:53:18.824Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:53:18.828Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:53:18.833Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:53:18.837Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:53:18.843Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:53:21.249Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:53:21.279Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:54:21.292Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:55:21.338Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:56:21.344Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:57:21.411Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:58:21.292Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":18,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T13:58:21.303Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T13:58:21.956Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T13:58:21.961Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T13:58:21.965Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T13:58:21.970Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T13:58:21.974Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T13:58:21.979Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T13:58:21.983Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T13:58:21.988Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T13:58:24.646Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T13:58:24.670Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T13:59:24.682Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:00:24.744Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:01:24.753Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:02:24.820Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:03:24.680Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":19,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:03:24.688Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:03:25.177Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:03:25.182Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:03:25.186Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:03:25.192Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:03:25.196Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:03:25.201Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:03:25.205Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:03:25.211Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:03:27.524Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:03:27.583Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:04:27.601Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:05:27.668Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:06:27.674Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:07:27.737Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:08:27.600Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":20,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:08:27.613Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:08:28.318Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:08:28.323Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:08:28.326Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:08:28.329Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:08:28.331Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:08:28.334Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:08:28.337Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:08:28.340Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:08:31.084Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:08:31.111Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:09:31.127Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:10:31.176Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:11:31.183Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:12:31.246Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:13:31.125Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":21,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:13:31.137Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:13:31.915Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:13:31.920Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:13:31.924Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:13:31.929Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:13:31.933Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:13:31.939Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:13:31.943Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:13:31.950Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:13:34.432Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:13:34.456Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:14:34.470Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:15:34.501Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:16:34.507Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:17:34.571Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:18:34.468Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":22,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:18:34.476Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:18:35.160Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:18:35.165Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:18:35.169Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:18:35.174Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:18:35.179Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:18:35.184Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:18:35.188Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:18:35.195Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:18:37.202Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:18:37.238Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:19:37.255Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:20:37.318Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:21:37.323Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:22:37.391Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:23:37.251Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":23,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:23:37.265Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:23:37.946Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:23:37.952Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:23:37.956Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:23:37.961Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:23:37.965Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:23:37.970Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:23:37.974Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:23:37.980Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:23:40.575Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:23:40.606Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:24:40.622Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:25:40.676Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:26:40.682Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:27:40.707Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:28:40.621Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":24,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:28:40.638Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:28:41.477Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:28:41.483Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:28:41.486Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:28:41.492Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:28:41.495Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:28:41.500Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:28:41.504Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:28:41.510Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:28:44.123Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:28:44.147Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:29:44.160Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:30:44.205Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:31:44.210Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:32:44.273Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:33:44.158Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":25,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:33:44.171Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:33:44.819Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:33:44.822Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:33:44.824Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:33:44.827Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:33:44.830Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:33:44.833Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:33:44.836Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:33:44.839Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:33:46.917Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:33:46.949Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:34:46.963Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:35:47.030Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:36:47.034Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:37:47.080Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:38:46.961Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":26,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:38:46.975Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:38:47.917Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:38:47.923Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:38:47.927Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:38:47.933Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:38:47.936Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:38:47.942Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:38:47.946Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:38:47.952Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:38:50.399Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:38:50.432Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:39:50.443Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:40:50.475Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:41:50.480Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:42:50.545Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:43:50.444Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":27,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:43:50.455Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:43:51.168Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:43:51.173Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:43:51.177Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:43:51.182Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:43:51.185Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:43:51.190Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:43:51.194Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:43:51.200Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:43:53.641Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:43:53.684Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:44:53.695Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:45:53.728Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:46:53.734Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:47:53.780Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:48:53.695Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":28,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:48:53.707Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:48:54.139Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:48:54.142Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:48:54.145Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:48:54.148Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:48:54.150Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:48:54.153Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:48:54.155Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:48:54.158Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:48:57.143Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:48:57.182Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:49:57.195Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:50:57.213Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:51:57.218Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:52:57.282Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:53:57.193Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":29,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:53:57.200Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:53:58.025Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:53:58.030Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:53:58.033Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:53:58.036Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:53:58.038Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:53:58.041Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:53:58.044Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:53:58.047Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:54:00.641Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:54:00.668Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T14:55:00.682Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:56:00.743Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:57:00.753Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:58:00.816Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:59:00.680Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":30,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T14:59:00.695Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T14:59:01.452Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T14:59:01.457Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T14:59:01.460Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T14:59:01.466Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T14:59:01.470Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T14:59:01.475Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T14:59:01.479Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T14:59:01.484Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T14:59:03.731Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T14:59:03.767Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:00:03.777Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:01:03.840Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:02:03.846Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:03:03.901Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:04:03.777Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":31,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:04:03.787Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:04:04.534Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:04:04.539Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:04:04.542Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:04:04.545Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:04:04.547Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:04:04.551Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:04:04.553Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:04:04.556Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:04:07.231Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:04:07.256Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:05:07.268Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:06:07.331Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:07:07.336Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:08:07.383Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:09:07.267Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":32,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:09:07.278Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:09:08.084Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:09:08.089Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:09:08.093Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:09:08.098Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:09:08.102Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:09:08.105Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:09:08.108Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:09:08.111Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:09:11.237Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:09:11.273Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:10:11.286Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:11:11.300Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:12:11.312Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:13:11.366Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:14:11.285Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":33,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:14:11.301Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:14:11.956Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:14:11.959Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:14:11.962Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:14:11.964Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:14:11.966Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:14:11.969Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:14:11.971Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:14:11.975Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:14:14.433Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:14:14.459Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:15:14.473Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:16:14.526Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:17:14.532Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:18:14.589Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:19:14.471Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":34,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:19:14.482Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:19:15.291Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:19:15.294Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:19:15.297Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:19:15.300Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:19:15.302Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:19:15.305Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:19:15.308Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:19:15.312Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:19:17.268Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:19:17.295Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:20:17.309Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:21:17.373Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:22:17.378Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:23:17.423Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:24:17.307Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":35,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:24:17.318Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:24:23.032Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:24:23.037Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:24:23.040Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:24:23.043Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:24:23.046Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:24:23.049Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:24:23.051Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:24:23.054Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:24:25.617Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:24:25.650Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:25:25.664Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:26:25.726Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:27:25.736Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:28:25.795Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:29:25.662Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":36,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:29:25.672Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:29:26.494Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:29:26.500Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:29:26.504Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:29:26.510Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:29:26.515Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:29:26.520Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:29:26.524Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:29:26.528Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:29:29.472Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:29:29.517Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:30:29.530Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:31:29.597Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:32:29.608Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:33:29.639Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:34:29.529Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":37,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:34:29.546Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:34:30.207Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:34:30.212Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:34:30.215Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:34:30.218Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:34:30.221Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:34:30.224Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:34:30.227Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:34:30.230Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:34:33.192Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:34:33.233Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:35:33.248Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:36:33.300Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:37:33.312Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:38:33.331Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:39:33.248Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":38,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:39:33.259Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:39:34.551Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:39:34.554Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:39:34.556Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:39:34.559Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:39:34.562Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:39:34.564Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:39:34.567Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:39:34.570Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:39:37.350Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:39:37.402Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:40:37.416Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:41:37.480Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:42:37.486Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:43:37.520Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:44:37.414Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":39,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:44:37.429Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:44:38.159Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:44:38.162Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:44:38.164Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:44:38.168Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:44:38.170Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:44:38.174Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:44:38.177Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:44:38.180Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:44:41.167Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:44:41.198Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:45:41.212Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:46:41.269Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:47:41.276Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:48:41.339Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:49:41.210Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":40,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:49:41.226Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:49:41.927Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:49:41.931Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:49:41.933Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:49:41.937Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:49:41.940Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:49:41.944Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:49:41.946Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:49:41.949Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:49:44.156Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:49:44.198Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:50:44.210Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:51:44.273Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:52:44.277Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:53:44.340Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:54:44.210Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":41,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:54:44.219Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:54:44.896Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:54:44.901Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:54:44.905Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:54:44.910Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:54:44.914Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:54:44.919Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:54:44.922Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:54:44.926Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:54:47.512Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:54:47.541Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T15:55:47.554Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:56:47.617Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:57:47.623Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:58:47.636Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:59:47.553Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":42,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T15:59:47.564Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T15:59:48.218Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T15:59:48.222Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T15:59:48.225Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T15:59:48.228Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T15:59:48.230Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T15:59:48.233Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T15:59:48.236Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T15:59:48.239Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T15:59:51.309Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T15:59:51.337Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:00:51.350Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:01:51.413Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:02:51.419Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:03:51.482Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:04:51.348Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":43,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:04:51.359Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:04:51.900Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:04:51.905Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:04:51.909Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:04:51.914Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:04:51.917Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:04:51.922Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:04:51.925Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:04:51.929Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:04:54.253Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:04:54.288Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:05:54.300Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:06:54.346Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:07:54.352Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:08:54.414Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:09:54.298Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":44,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:09:54.310Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:09:55.368Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:09:55.373Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:09:55.377Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:09:55.381Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:09:55.385Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:09:55.391Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:09:55.395Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:09:55.400Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:09:58.066Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:09:58.095Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:10:58.109Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:11:58.160Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:12:58.170Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:13:58.210Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:14:58.106Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":45,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:14:58.114Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:14:58.891Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:14:58.896Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:14:58.898Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:14:58.901Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:14:58.903Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:14:58.907Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:14:58.909Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:14:58.913Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:15:00.900Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:15:00.944Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:16:00.955Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:17:01.016Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:18:01.022Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:19:01.085Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:20:00.954Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":46,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:20:00.966Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:20:01.659Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:20:01.664Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:20:01.667Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:20:01.670Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:20:01.673Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:20:01.676Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:20:01.679Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:20:01.682Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:20:03.703Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:20:03.733Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:21:03.745Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:22:03.809Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:23:03.815Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:24:03.863Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:25:03.743Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":47,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:25:03.754Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:25:04.365Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:25:04.370Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:25:04.373Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:25:04.378Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:25:04.382Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:25:04.388Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:25:04.392Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:25:04.399Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:25:07.191Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:25:07.224Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:26:07.237Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:27:07.299Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:28:07.304Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:29:07.333Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:30:07.235Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":48,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:30:07.245Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:30:08.078Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:30:08.083Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:30:08.087Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:30:08.092Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:30:08.096Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:30:08.101Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:30:08.105Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:30:08.110Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:30:11.409Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:30:11.442Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:31:11.456Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:32:11.459Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:33:11.462Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:34:11.496Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:35:11.452Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":49,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:35:11.469Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:35:12.159Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:35:12.165Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:35:12.168Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:35:12.171Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:35:12.173Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:35:12.178Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:35:12.180Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:35:12.183Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:35:14.680Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:35:14.940Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:36:14.953Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:37:15.008Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:38:15.015Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:39:15.078Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:40:14.950Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":50,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:40:14.958Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:40:16.347Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:40:16.350Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:40:16.352Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:40:16.356Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:40:16.358Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:40:16.360Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:40:16.363Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:40:16.366Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:40:19.313Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:40:19.541Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:41:19.555Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:42:19.623Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:43:19.629Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:44:19.692Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:45:19.554Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":51,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:45:19.561Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:45:20.178Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:45:20.181Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:45:20.184Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:45:20.187Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:45:20.190Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:45:20.193Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:45:20.195Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:45:20.198Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:45:22.553Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:45:22.588Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:46:22.598Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:47:22.652Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:48:22.662Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:49:22.726Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:50:22.600Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":52,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:50:22.615Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:50:23.254Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:50:23.259Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:50:23.262Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:50:23.265Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:50:23.268Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:50:23.272Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:50:23.274Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:50:23.278Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:50:26.288Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:50:26.318Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:51:26.331Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:52:26.389Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:53:26.395Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:54:26.453Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:55:26.329Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":53,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:55:26.341Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T16:55:26.915Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T16:55:26.918Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T16:55:26.921Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T16:55:26.923Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T16:55:26.926Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T16:55:26.929Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T16:55:26.932Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T16:55:26.935Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T16:55:29.096Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T16:55:29.130Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T16:56:29.142Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:57:29.205Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:58:29.210Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T16:59:29.273Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:00:29.141Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":54,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:00:29.152Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:00:29.732Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:00:29.735Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:00:29.738Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:00:29.740Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:00:29.742Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:00:29.745Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:00:29.748Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:00:29.750Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:00:32.192Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:00:32.227Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:01:32.240Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:02:32.248Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:03:32.258Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:04:32.321Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:05:32.238Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":55,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:05:32.243Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:05:32.856Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:05:32.859Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:05:32.861Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:05:32.864Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:05:32.866Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:05:32.870Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:05:32.872Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:05:32.876Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:05:35.484Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:05:35.515Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:06:35.526Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:07:35.577Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:08:35.582Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:09:35.644Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:10:35.525Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":56,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:10:35.542Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:10:37.055Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:10:37.060Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:10:37.064Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:10:37.069Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:10:37.072Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:10:37.077Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:10:37.082Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:10:37.090Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:10:39.647Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:10:39.685Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:11:39.697Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:12:39.731Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:13:39.735Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:14:39.763Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:15:39.695Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":57,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:15:39.705Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:15:40.330Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:15:40.335Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:15:40.338Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:15:40.341Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:15:40.344Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:15:40.347Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:15:40.350Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:15:40.354Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:15:43.314Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:15:43.347Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:16:43.359Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:17:43.410Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:18:43.417Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:19:43.480Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:20:43.359Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":58,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:20:43.370Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:20:44.162Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:20:44.168Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:20:44.171Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:20:44.174Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:20:44.176Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:20:44.179Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:20:44.182Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:20:44.185Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:20:47.543Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:20:47.579Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:21:47.592Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:22:47.654Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:23:47.658Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:24:47.721Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:25:47.593Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":59,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:25:47.604Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:25:48.533Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:25:48.539Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:25:48.542Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:25:48.545Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:25:48.547Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:25:48.550Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:25:48.553Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:25:48.555Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:25:50.854Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:25:50.886Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:26:50.896Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:27:50.924Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:28:50.930Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:29:50.989Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:30:50.895Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":60,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:30:50.909Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:30:51.363Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:30:51.368Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:30:51.372Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:30:51.378Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:30:51.382Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:30:51.388Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:30:51.392Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:30:51.397Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:30:53.918Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:30:53.968Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:31:53.981Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:32:54.042Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:33:54.048Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:34:54.052Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:35:53.980Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":61,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:35:53.986Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:35:54.633Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:35:54.636Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:35:54.639Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:35:54.642Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:35:54.644Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:35:54.647Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:35:54.650Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:35:54.654Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:35:57.452Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:35:57.486Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:36:57.498Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:37:57.560Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:38:57.565Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:39:57.628Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:40:57.497Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":62,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:40:57.509Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:40:58.662Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:40:58.668Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:40:58.671Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:40:58.677Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:40:58.681Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:40:58.688Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:40:58.692Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:40:58.698Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:41:01.081Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:41:01.115Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:42:01.129Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:43:01.193Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:44:01.198Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:45:01.260Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:46:01.127Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":63,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:46:01.142Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:46:01.807Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:46:01.810Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:46:01.812Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:46:01.815Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:46:01.817Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:46:01.820Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:46:01.823Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:46:01.825Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:46:04.498Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:46:04.548Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:47:04.564Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:48:04.622Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:49:04.627Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:50:04.694Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:51:04.561Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":64,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:51:04.568Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:51:05.417Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:51:05.421Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:51:05.425Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:51:05.428Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:51:05.430Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:51:05.434Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:51:05.436Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:51:05.438Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:51:08.458Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:51:08.498Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:52:08.511Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:53:08.573Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:54:08.580Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:55:08.638Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:56:08.510Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":65,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:56:08.521Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T17:56:09.149Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T17:56:09.154Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T17:56:09.158Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T17:56:09.164Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T17:56:09.168Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T17:56:09.173Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T17:56:09.177Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T17:56:09.183Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T17:56:11.699Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T17:56:11.736Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T17:57:11.750Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:58:11.771Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T17:59:11.777Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:00:11.839Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:01:11.749Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":66,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:01:11.760Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T18:01:12.387Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T18:01:12.392Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T18:01:12.396Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T18:01:12.401Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T18:01:12.405Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T18:01:12.410Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T18:01:12.414Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T18:01:12.420Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T18:01:15.010Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T18:01:15.051Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T18:02:15.067Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:03:15.130Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:04:15.135Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:05:15.166Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:06:15.063Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":67,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:06:15.075Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T18:06:16.045Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T18:06:16.050Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T18:06:16.053Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T18:06:16.056Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T18:06:16.059Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T18:06:16.062Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T18:06:16.065Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T18:06:16.068Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T18:06:18.535Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T18:06:18.574Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T18:07:18.585Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:08:18.647Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:09:18.652Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:10:18.689Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:11:18.584Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":68,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:11:18.592Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T18:11:19.339Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T18:11:19.344Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T18:11:19.347Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T18:11:19.350Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T18:11:19.353Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T18:11:19.357Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T18:11:19.359Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T18:11:19.362Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T18:11:21.788Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T18:11:21.824Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T18:12:21.837Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:13:21.899Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:14:21.904Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:15:21.971Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:16:21.833Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":69,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:16:21.844Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T18:16:22.576Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T18:16:22.581Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T18:16:22.584Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T18:16:22.590Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T18:16:22.594Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T18:16:22.599Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T18:16:22.602Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T18:16:22.606Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T18:16:25.468Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T18:16:25.505Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T18:17:25.517Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:18:25.562Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:19:25.567Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:20:25.630Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:21:25.516Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":70,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:21:25.528Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T18:21:25.990Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T18:21:25.995Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T18:21:25.999Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T18:21:26.004Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T18:21:26.007Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T18:21:26.013Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T18:21:26.016Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T18:21:26.021Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T18:21:29.018Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T18:21:29.060Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T18:22:29.073Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:23:29.140Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:24:29.146Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:25:29.208Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:26:29.071Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":71,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:26:29.081Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T18:26:29.656Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T18:26:29.662Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T18:26:29.666Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T18:26:29.671Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T18:26:29.675Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T18:26:29.680Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T18:26:29.684Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T18:26:29.689Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T18:26:31.738Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T18:26:31.781Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T18:27:13.617Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":72,"step":6,"message":"Monitoring window active"}
+{"time":"2026-12-23T18:27:13.629Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T18:27:14.221Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T18:27:14.226Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T18:27:14.229Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T18:27:14.234Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T18:27:14.237Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T18:27:14.242Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T18:27:14.246Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T18:27:14.251Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T18:27:16.590Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T18:27:16.630Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T18:27:16.641Z","run":"21d10fe4-604f-4500-94d3-49180f3de093","cycle":73,"step":6,"message":"Patrol completed"}
