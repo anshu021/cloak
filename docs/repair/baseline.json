@@ -1,0 +1,39 @@
+{
+  "project": "anshu021_cloak-candidate",
+  "revision": "d0e70e98a19cb28d162060e8e7097766d970882a",
+  "id": "AaKi-HBPEX0KKf2KIIta",
+  "gate": {
+    "state": "OK",
+    "analysisId": "be74634b-8feb-478e-ab5d-a0dffb5facc8",
+    "detail": "Candidate analysis be74634b-8feb-478e-ab5d-a0dffb5facc8"
+  },
+  "triage": {
+    "issues": [
+      {
+        "key": "AaKi-HTUnc3eHZ52ULEs",
+        "rule": "typescript:S7767",
+        "file": "src/shift-progress.ts",
+        "line": 5,
+        "severity": "MAJOR",
+        "message": "Use `Math.trunc` instead of `~~`."
+      }
+    ],
+    "issueTotal": 1,
+    "hotspotTotal": 0,
+    "hotspots": [],
+    "mainGate": "OK",
+    "metrics": {
+      "coverage": "80.1",
+      "duplicated_lines_density": "0.0",
+      "ncloc": "2379"
+    },
+    "selected": {
+      "key": "AaKi-HTUnc3eHZ52ULEs",
+      "rule": "typescript:S7767",
+      "file": "src/shift-progress.ts",
+      "line": 5,
+      "severity": "MAJOR",
+      "message": "Use `Math.trunc` instead of `~~`."
+    }
+  }
+}

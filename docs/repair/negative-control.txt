@@ -1,0 +1,20 @@
+Local negative control {
+  patch: {
+    state: 'prepared',
+    sha: '8567ba64a8b2be76d0f0869ecf6a88b09e560414',
+    branch: 'cloak/23d3c4bd-8bea-42a9-bf6b-09ecae7ce23b-1',
+    detail: 'local negative control'
+  },
+  tests: { state: 'failed', detail: 'npm test exited 1' },
+  gate: {
+    state: 'SKIPPED',
+    detail: 'Candidate tests did not pass or no patch was available'
+  }
+}
+
+✖ controlled repair preserves whole percentages for partial and completed shifts (2.321638ms)
+ℹ tests 19
+ℹ pass 18
+ℹ fail 1
+✖ controlled repair preserves whole percentages for partial and completed shifts (2.321638ms)
+  99 !== 33

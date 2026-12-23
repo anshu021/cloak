@@ -1,0 +1,27 @@
+✔ candidate project scans stay separate from main (728.714572ms)
+✔ named branch scans reuse receipts and enforce patch limits (847.450374ms)
+✔ Sonar data uses independent issue and hotspot APIs, pagination, and authenticated reads (42.374779ms)
+✔ candidate gate is read by exact analysis id and preserves a failing result (2.131485ms)
+✔ maintainability selection excludes traversal, attempted issues and unsupported paths (0.427635ms)
+✔ each of five plug-test boundaries exits 1 and resumes without repeating completed work (1703.480662ms)
+✔ failed step leaves the checkpoint on the current step (1.481565ms)
+✔ lost webhook acknowledgement is recorded and never automatically resubmitted (1.549386ms)
+✔ log tail tolerates an unfinished last write; handover distinguishes two gates (1.389777ms)
+✔ preflight reports checks without model or scanner execution (8.974797ms)
+✔ mandatory configuration and failed external checks return failure with remediation (0.94291ms)
+✔ Sonar API errors are safely summarized and candidate collisions fail (1.541912ms)
+✔ Tirion checks dynamically resolve the build model provider and hide auth output (1.374495ms)
+✔ Sonar connectivity failures provide safe categorized remediation (6.038426ms)
+✔ preflight handles real OAuth status, isolated candidate scans and optional webhooks (1.274812ms)
+✔ preflight warns about malformed or untrusted webhook URLs without contacting them (0.50142ms)
+✔ preflight rejects broken configuration and credentials for a different Tirion provider (1.816858ms)
+✔ preflight separates nested DNS and timeout causes without leaking request details (0.795265ms)
+✔ controlled repair preserves whole percentages for partial and completed shifts (0.228424ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3552.364748

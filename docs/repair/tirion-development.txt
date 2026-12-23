@@ -1,0 +1,33 @@
+Tirion development  |  Cloak  |  December 19, 2026
+Session title     Audit Cloak overnight SRE architecture
+Source           Local Tirion session export, successful apply_patch events only
+Commit           3060c9407b1e7781ddd9455e0808900749e3561c
+File             src/preflight.ts
+Result           191 lines. Reconstructed file matches the committed file byte for byte.
+Git blob         5e708d6fcd73169e7c6b9bc3e0a88ec7dc6bc4a8
+Check with       git rev-parse 3060c94:src/preflight.ts
+
+Selected successful tool operations from the session (UTC)
+The comparison above covers preflight.ts only. The tests also received later edits.
+
+2026-12-19 10:56:48Z   create_file       src/preflight.ts
+2026-12-19 10:57:55Z   search_replace    src/preflight.ts
+2026-12-19 10:57:55Z   search_replace    src/preflight.ts
+2026-12-19 10:57:55Z   search_replace    src/preflight.ts
+2026-12-19 10:58:17Z   create_file       tests/preflight.test.ts
+2026-12-19 10:58:36Z   search_replace    src/preflight.ts
+2026-12-19 10:58:49Z   search_replace    tests/preflight.test.ts
+2026-12-19 11:06:09Z   search_replace    src/preflight.ts
+2026-12-19 11:06:09Z   search_replace    src/preflight.ts
+2026-12-19 11:06:09Z   search_replace    src/preflight.ts
+2026-12-19 11:06:38Z   search_replace    tests/preflight.test.ts
+2026-12-19 11:06:38Z   search_replace    tests/preflight.test.ts
+2026-12-19 11:06:38Z   search_replace    tests/preflight.test.ts
+2026-12-19 11:06:59Z   search_replace    src/preflight.ts
+2026-12-19 11:07:21Z   search_replace    tests/preflight.test.ts
+2026-12-19 11:07:21Z   search_replace    tests/preflight.test.ts
+2026-12-19 11:11:29Z   search_replace    src/preflight.ts
+2026-12-19 11:11:29Z   search_replace    src/preflight.ts
+2026-12-19 11:11:29Z   search_replace    src/preflight.ts
+2026-12-19 11:11:43Z   search_replace    tests/preflight.test.ts
+2026-12-19 11:11:43Z   search_replace    tests/preflight.test.ts

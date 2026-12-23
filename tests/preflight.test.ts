@@ -194,6 +194,26 @@ async function readiness(options: CheckOptions = {}) {
   }
 }
 
+test("preflight looks up dotted Tirion model names as a single TOML key", async () => {
+  const lookup = 'config show model_profiles."gpt-6.3-astra".provider_profile --json';
+  const result = await readiness({ replies: {
+    "config show roles.build --json": JSON.stringify({ data: { value: "gpt-6.3-astra" } }),
+    [lookup]: JSON.stringify({ data: { value: "chatgpt" } }),
+  } });
+  assert.equal(result.code, 0);
+  assert.ok(result.calls.includes("tirion " + lookup));
+  assert.ok(result.calls.includes("tirion auth status chatgpt --json"));
+});
+
+test("unset Tirion Build role reports how to select a model before checking auth", async () => {
+  const result = await readiness({ replies: {
+    "config show roles.build --json": JSON.stringify({ data: { value: "—" } }),
+  } });
+  assert.equal(result.code, 1);
+  assert.match(result.output, /FAIL Tirion authentication.*\/config active-models/);
+  assert.ok(!result.calls.some(call => call.startsWith("tirion auth")));
+});
+
 test("preflight handles real OAuth status, isolated candidate scans and optional webhooks", async () => {
   const result = await readiness({ webhooks: {
     SLACK_WEBHOOK_URL: "https://hooks.slack.com/services/private-value",

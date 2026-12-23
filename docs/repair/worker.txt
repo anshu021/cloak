@@ -1,0 +1,5 @@
+tool: read_slice, src/shift-progress.ts
+tool: read_slice, tests/shift-progress.test.ts
+tool: apply_patch, src/shift-progress.ts
+Fixed S7767 in `src/shift-progress.ts:5` by replacing `~~` with `Math.trunc`, preserving the existing `NaN`-to-zero behavior.
+The targeted test and all 121 equivalence checks passed. Only the requested file changed.

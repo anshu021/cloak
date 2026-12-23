@@ -18,6 +18,7 @@ jobs:
       - working-directory: frontend
         run: npm ci
       - run: npm run typecheck
+      - run: npm run verify:repair -- --offline
       - run: npm run test:coverage
       - run: npm run test:omega
       - run: npm run build

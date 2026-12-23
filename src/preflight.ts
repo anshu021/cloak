@@ -55,8 +55,14 @@ export async function preflight(deps: Dependencies = {}) {
       const role = safeJson(roleResult.stdout);
       const model = findString(role, ["model", "model_profile", "modelProfile", "profile"]) ??
         (role && typeof role === "object" && "data" in role && role.data && typeof role.data === "object" && "value" in role.data && typeof role.data.value === "string" ? role.data.value : undefined);
-      if (!model || !/^[\w.-]+$/.test(model)) throw Error("build model is not configured");
-      const profileResult = await run("tirion", ["config", "show", `model_profiles.${model}.provider_profile`, "--json"], cwd, { timeout: 10_000 });
+      if (!model || model === "—") {
+        add("Tirion authentication and model", "FAIL", "No Build model selected. Open Tirion, enter /config active-models and assign a saved model profile to Build. Then rerun npm run preflight.");
+        return;
+      }
+      if (!/^[\w.-]+$/.test(model)) throw Error("unsupported model profile name");
+      // Tirion treats unquoted dots as TOML key separators.
+      const modelKey = model.includes(".") ? JSON.stringify(model) : model;
+      const profileResult = await run("tirion", ["config", "show", `model_profiles.${modelKey}.provider_profile`, "--json"], cwd, { timeout: 10_000 });
       if (profileResult.code !== 0) throw Error("provider profile unavailable");
       const profile = safeJson(profileResult.stdout);
       const provider = typeof profile === "string" ? profile :

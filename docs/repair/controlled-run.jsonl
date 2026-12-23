@@ -1,0 +1,16 @@
+{"time":"2026-12-23T12:55:36.391Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":1,"message":"CONTROLLED INTEGRATION TEST ONLY • anshu021_cloak-candidate"}
+{"time":"2026-12-23T12:55:38.826Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":1,"message":"START Triage issues"}
+{"time":"2026-12-23T12:55:41.535Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":1,"message":"Inspector local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:55:41.535Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":1,"message":"DONE Triage issues"}
+{"time":"2026-12-23T12:55:41.537Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":2,"message":"START Prepare patch"}
+{"time":"2026-12-23T12:56:08.493Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":2,"message":"DONE Prepare patch"}
+{"time":"2026-12-23T12:56:08.495Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":3,"message":"PROCESS TERMINATED FOR PULL-THE-PLUG TEST"}
+{"time":"2026-12-23T12:56:24.880Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":3,"message":"RESTORING FROM CHECKPOINT AT STEP 3"}
+{"time":"2026-12-23T12:56:27.332Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":3,"message":"START Run tests"}
+{"time":"2026-12-23T12:56:31.894Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":3,"message":"DONE Run tests"}
+{"time":"2026-12-23T12:56:31.899Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":4,"message":"START Verify quality gate"}
+{"time":"2026-12-23T12:57:57.865Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":4,"message":"DONE Verify quality gate"}
+{"time":"2026-12-23T12:57:57.868Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":5,"message":"START Dispatch handover"}
+{"time":"2026-12-23T12:58:00.447Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":5,"message":"Reporter local model unavailable. Recording measured results only."}
+{"time":"2026-12-23T12:58:00.815Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":5,"message":"DONE Dispatch handover"}
+{"time":"2026-12-23T12:58:00.824Z","run":"4fa99ca1-1414-4544-968b-8002d075f680","cycle":1,"step":6,"message":"Controlled test completed"}

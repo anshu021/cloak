@@ -1,0 +1,11 @@
+diff --git a/src/shift-progress.ts b/src/shift-progress.ts
+index 134f16a..cb8cd93 100644
+--- a/src/shift-progress.ts
++++ b/src/shift-progress.ts
+@@ -2,5 +2,5 @@
+ export function wholePercent(done: number, total: number): number {
+   if (total <= 0) return 0;
+   const percent = Math.min(100, Math.max(0, done / total * 100));
+-  return ~~percent;
++  return Number.isNaN(percent) ? 0 : Math.trunc(percent);
+ }

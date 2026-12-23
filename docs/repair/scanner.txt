@@ -1,0 +1,8 @@
+18:26:47.128 INFO  Project key: anshu021_cloak-candidate
+18:26:56.233 INFO  29/29 source files have been analyzed for the text and secrets analysis
+18:27:15.252 INFO  26/26 source files have been analyzed
+18:27:50.046 INFO  SCM Publisher 27/27 source files have been analyzed (done) | time=329ms
+18:27:50.064 INFO  SCM revision ID '37dd325aa580fe1ebc46ea82a23e52d7abeacff5'
+18:27:51.938 INFO  ANALYSIS SUCCESSFUL, you can find the results at: https://sonarcloud.io/dashboard?id=anshu021_cloak-candidate
+18:27:51.942 INFO  More about the report processing at https://sonarcloud.io/api/ce/task?id=AaKi-r-BKi0ao1WUWM0F
+18:27:56.782 INFO  EXECUTION SUCCESS

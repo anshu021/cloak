@@ -1,0 +1,145 @@
+{
+  "scope": "Controlled integration test on an isolated copy of Cloak",
+  "project": "anshu021_cloak-candidate",
+  "runId": "4fa99ca1-1414-4544-968b-8002d075f680",
+  "issue": {
+    "key": "AaKi-HTUnc3eHZ52ULEs",
+    "rule": "typescript:S7767",
+    "file": "src/shift-progress.ts",
+    "line": 5,
+    "severity": "MAJOR",
+    "message": "Use `Math.trunc` instead of `~~`."
+  },
+  "baseline": {
+    "commit": "d0e70e98a19cb28d162060e8e7097766d970882a",
+    "analysis": "be74634b-8feb-478e-ab5d-a0dffb5facc8",
+    "gate": "OK",
+    "open": 1
+  },
+  "candidate": {
+    "commit": "37dd325aa580fe1ebc46ea82a23e52d7abeacff5",
+    "analysis": "56750a76-2045-4626-9143-0af03530bb6b",
+    "gate": "OK",
+    "open": 0,
+    "status": "CLOSED",
+    "resolution": "FIXED"
+  },
+  "patch": {
+    "removed": "  return ~~percent;",
+    "added": "  return Number.isNaN(percent) ? 0 : Math.trunc(percent);"
+  },
+  "tests": {
+    "total": 19,
+    "passed": 19,
+    "failed": 0,
+    "results": [
+      "candidate project scans stay separate from main (728.714572ms)",
+      "named branch scans reuse receipts and enforce patch limits (847.450374ms)",
+      "Sonar data uses independent issue and hotspot APIs, pagination, and authenticated reads (42.374779ms)",
+      "candidate gate is read by exact analysis id and preserves a failing result (2.131485ms)",
+      "maintainability selection excludes traversal, attempted issues and unsupported paths (0.427635ms)",
+      "each of five plug-test boundaries exits 1 and resumes without repeating completed work (1703.480662ms)",
+      "failed step leaves the checkpoint on the current step (1.481565ms)",
+      "lost webhook acknowledgement is recorded and never automatically resubmitted (1.549386ms)",
+      "log tail tolerates an unfinished last write; handover distinguishes two gates (1.389777ms)",
+      "preflight reports checks without model or scanner execution (8.974797ms)",
+      "mandatory configuration and failed external checks return failure with remediation (0.94291ms)",
+      "Sonar API errors are safely summarized and candidate collisions fail (1.541912ms)",
+      "Tirion checks dynamically resolve the build model provider and hide auth output (1.374495ms)",
+      "Sonar connectivity failures provide safe categorized remediation (6.038426ms)",
+      "preflight handles real OAuth status, isolated candidate scans and optional webhooks (1.274812ms)",
+      "preflight warns about malformed or untrusted webhook URLs without contacting them (0.50142ms)",
+      "preflight rejects broken configuration and credentials for a different Tirion provider (1.816858ms)",
+      "preflight separates nested DNS and timeout causes without leaking request details (0.795265ms)",
+      "controlled repair preserves whole percentages for partial and completed shifts (0.228424ms)"
+    ]
+  },
+  "negativeControl": {
+    "total": 19,
+    "passed": 18,
+    "failed": 1,
+    "gate": "SKIPPED"
+  },
+  "events": [
+    {
+      "time": "2026-12-23T12:55:36.391Z",
+      "step": 1,
+      "message": "CONTROLLED INTEGRATION TEST ONLY • anshu021_cloak-candidate"
+    },
+    {
+      "time": "2026-12-23T12:55:38.826Z",
+      "step": 1,
+      "message": "START Triage issues"
+    },
+    {
+      "time": "2026-12-23T12:55:41.535Z",
+      "step": 1,
+      "message": "Inspector local model unavailable. Recording measured results only."
+    },
+    {
+      "time": "2026-12-23T12:55:41.535Z",
+      "step": 1,
+      "message": "DONE Triage issues"
+    },
+    {
+      "time": "2026-12-23T12:55:41.537Z",
+      "step": 2,
+      "message": "START Prepare patch"
+    },
+    {
+      "time": "2026-12-23T12:56:08.493Z",
+      "step": 2,
+      "message": "DONE Prepare patch"
+    },
+    {
+      "time": "2026-12-23T12:56:08.495Z",
+      "step": 3,
+      "message": "PROCESS TERMINATED FOR PULL-THE-PLUG TEST"
+    },
+    {
+      "time": "2026-12-23T12:56:24.880Z",
+      "step": 3,
+      "message": "RESTORING FROM CHECKPOINT AT STEP 3"
+    },
+    {
+      "time": "2026-12-23T12:56:27.332Z",
+      "step": 3,
+      "message": "START Run tests"
+    },
+    {
+      "time": "2026-12-23T12:56:31.894Z",
+      "step": 3,
+      "message": "DONE Run tests"
+    },
+    {
+      "time": "2026-12-23T12:56:31.899Z",
+      "step": 4,
+      "message": "START Verify quality gate"
+    },
+    {
+      "time": "2026-12-23T12:57:57.865Z",
+      "step": 4,
+      "message": "DONE Verify quality gate"
+    },
+    {
+      "time": "2026-12-23T12:57:57.868Z",
+      "step": 5,
+      "message": "START Dispatch handover"
+    },
+    {
+      "time": "2026-12-23T12:58:00.447Z",
+      "step": 5,
+      "message": "Reporter local model unavailable. Recording measured results only."
+    },
+    {
+      "time": "2026-12-23T12:58:00.815Z",
+      "step": 5,
+      "message": "DONE Dispatch handover"
+    },
+    {
+      "time": "2026-12-23T12:58:00.824Z",
+      "step": 6,
+      "message": "Controlled test completed"
+    }
+  ]
+}

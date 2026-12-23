@@ -1,41 +1,74 @@
-import { useEffect, useState } from "react";
-import type { Snapshot } from "./status";
-import { steps } from "../src/types";
-type Tab = "Overview" | "Activity" | "Handover";
-const fmt = (d: string | number) =>
-  new Date(d).toLocaleTimeString([], {
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    hour12: false,
-  });
-const roles = ["Inspector", "Fixer", "Gatekeeper", "Gatekeeper", "Reporter"];
-export function Dashboard() {
+import { useState, useEffect, useRef } from "react";
+import type { Snapshot, Patrol } from "./status.ts";
+import { Icon, type SymbolName } from "./Icon.tsx";
+import { Overview } from "./Overview.tsx";
+import { Activity, Report } from "./Journal.tsx";
+import { RepairBanner, VerifiedRepair } from "./Repair.tsx";
+import { clock, duration, progress, projectName, stamp } from "./patrol.ts";
+
+const tabs = [
+  "Overview",
+  "Activity log",
+  "Morning report",
+  "Verified repair",
+] as const;
+type Tab = (typeof tabs)[number];
+const tabIcons: SymbolName[] = ["grid", "pulse", "file", "shield"];
+const routes: Record<Tab, string> = {
+  Overview: "#overview",
+  "Activity log": "#activity",
+  "Morning report": "#report",
+  "Verified repair": "#repair",
+};
+function currentTab(): Tab {
+  if (typeof window === "undefined") return "Overview";
+  return tabs.find((t) => routes[t] === window.location.hash) ?? "Overview";
+}
+function navigate(tab: Tab) {
+  window.location.hash = routes[tab];
+}
+type Connection = "Connecting" | "Live feed" | "Offline";
+type Feed = {
+  data: Snapshot;
+  link: Connection;
+  auto: boolean;
+  at: number;
+  busy: boolean;
+  toggle: () => void;
+  refresh: () => void;
+};
+function useFeed(): Feed {
   const [data, setData] = useState<Snapshot>({ run: null, logs: [] });
-  const [tab, setTab] = useState<Tab>("Overview");
-  const [auto, setAuto] = useState(true),
-    [tick, setTick] = useState(0),
-    [filter, setFilter] = useState("");
-  const [link, setLink] = useState<"connecting" | "live" | "offline">(
-    "connecting",
-  );
+  const [auto, setAuto] = useState(true);
+  const [at, setAt] = useState(0);
+  const [busy, setBusy] = useState(false);
+  const [tick, setTick] = useState(0);
+  const [link, setLink] = useState<Connection>("Connecting");
   useEffect(() => {
+    if (!auto && !tick) return;
     const controller = new AbortController();
     let timer: ReturnType<typeof setTimeout>;
     async function refresh() {
+      const timeout = new AbortController();
+      const limit = setTimeout(() => timeout.abort(), 8000);
+      setBusy(true);
       try {
         const response = await fetch("/api/patrol", {
-          signal: controller.signal,
+          signal: AbortSignal.any([controller.signal, timeout.signal]),
           cache: "no-store",
         });
         if (!response.ok) throw Error("Unavailable");
         const value = (await response.json()) as Snapshot;
         if (!controller.signal.aborted) {
           setData(value);
-          setLink("live");
+          setAt(Date.now());
+          setLink("Live feed");
         }
       } catch {
-        if (!controller.signal.aborted) setLink("offline");
+        if (!controller.signal.aborted) setLink("Offline");
+      } finally {
+        clearTimeout(limit);
+        if (!controller.signal.aborted) setBusy(false);
       }
       if (auto && !controller.signal.aborted) timer = setTimeout(refresh, 2500);
     }
@@ -45,263 +78,271 @@ export function Dashboard() {
       clearTimeout(timer);
     };
   }, [auto, tick]);
-  const run = data.run,
-    done = run?.completed.length ?? 0;
-  const status =
-    link === "offline"
-      ? "Connection interrupted"
-      : run?.error
-        ? "Needs attention"
-        : run?.phase === "complete"
-          ? "Completed"
-          : run?.phase === "waiting"
-            ? "Monitoring"
-            : run
-              ? "On patrol"
-              : "Awaiting patrol";
-  const entries = data.logs.filter((e) =>
-    e.message.toLowerCase().includes(filter.toLowerCase()),
-  );
-  const visibleLogs = tab === "Activity" ? entries : data.logs.slice(-4);
-  const tiles = [
-    ["Code smells", run?.issues],
-    ["Security hotspots", run?.hotspots],
+  return {
+    data,
+    link,
+    auto,
+    at,
+    busy,
+    toggle: () => {
+      setTick(0);
+      setBusy(false);
+      setAuto((on) => !on);
+    },
+    refresh: () => setTick((t) => t + 1),
+  };
+}
+
+function Project({ run }: { run: Patrol }) {
+  const modal = useRef<HTMLDialogElement>(null);
+  const facts = [
+    ["Organization", run.organization],
+    ["Main project", run.project],
+    ["Candidate project", run.candidate || "Separate branch on main project"],
+    ["Base revision", run.revision],
+    ["Patrol ID", run.id],
+    ["Started", stamp(run.started)],
     [
-      "Test coverage",
-      run?.metrics?.coverage === undefined
-        ? undefined
-        : run.metrics.coverage + "%",
+      "Scheduled end",
+      run.until > run.started ? stamp(run.until) : "After one cycle",
     ],
-    ["Main quality gate", run?.mainGate],
+    [
+      "Check interval",
+      run.until > run.started
+        ? duration(run.interval) + " after each cycle"
+        : "Single check",
+    ],
+    ["Next check", run.phase === "waiting" ? stamp(run.nextPoll) : "—"],
+    ["Lines of code", run.metrics?.ncloc],
+    ["Checkpoint", ".omega/checkpoint.json"],
   ];
   return (
-    <div className="shell">
-      <header>
+    <div className="project">
+      <div className="identity">
+        <Icon name="repo" size={25} />
+        <h1>
+          <span>{run.organization}</span>
+          <i>/</i>
+          {projectName(run)}
+        </h1>
+      </div>
+      <div className="revision">
+        <span title="SonarQube main project">
+          <Icon name="branch" size={14} />
+          main
+        </span>
+        <span title="Base revision">
+          <Icon name="commit" size={16} />
+          {run.revision.slice(0, 7)}
+        </span>
+      </div>
+      <button
+        className="button"
+        onClick={() => modal.current?.showModal()}
+        aria-label="Run details"
+        aria-haspopup="dialog"
+      >
+        <Icon name="info" />
+        <span>Run details</span>
+      </button>
+      <dialog ref={modal} aria-labelledby="details-heading">
+        <div className="panel-title">
+          <h2 id="details-heading">Run details</h2>
+          <button
+            className="square"
+            aria-label="Close run details"
+            onClick={() => modal.current?.close()}
+          >
+            <Icon name="close" />
+          </button>
+        </div>
+        <dl className="facts">
+          {facts.map(
+            ([label, value]) =>
+              value && (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ),
+          )}
+        </dl>
+      </dialog>
+    </div>
+  );
+}
+
+function Header({
+  feed,
+  tab,
+  select,
+}: {
+  feed: Feed;
+  tab: Tab;
+  select: (value: Tab) => void;
+}) {
+  const { auto, link, busy, toggle, refresh } = feed;
+  const pauseLabel = auto ? "Pause feed" : "Resume feed";
+  return (
+    <header>
+      <div className="wrap top">
         <div className="brand">
-          <span className="wordmark" aria-hidden="true">
-            <i />
-            <i />
-            <i />
-          </span>
+          <img src="/mark.svg" alt="" width="34" height="34" />
           Cloak
         </div>
-        <span className="projectname">sonar-sre-night-patrol</span>
-        <span className="signal" role="status">
-          <i className={link === "live" && auto ? "online" : ""} />
-          {link === "live"
-            ? auto
-              ? "Live feed"
-              : "Feed paused"
-            : link === "offline"
-              ? "Offline"
-              : "Connecting"}
-        </span>
-      </header>
-      <main>
-        <div className="headline">
-          <div className="title-block">
-            <h1>Night patrol</h1>
-            <p className="patrol-state">{status}</p>
-          </div>
-          <div className="plot" aria-hidden="true">
-            <div className="range-rings">
-              {steps.map((step, i) => (
-                <i key={step} className={i < done ? "filled" : ""} />
-              ))}
-            </div>
-          </div>
-        </div>
         <nav aria-label="Dashboard views">
-          {(["Overview", "Activity", "Handover"] as const).map((t) => (
+          {tabs.map((t, i) => (
             <button
               key={t}
+              disabled={
+                !feed.data.run &&
+                (t === "Activity log" || t === "Morning report")
+              }
               aria-current={tab === t ? "page" : undefined}
-              onClick={() => setTab(t)}
+              onClick={() => select(t)}
             >
+              <Icon name={tabIcons[i]} size={16} />
               {t}
             </button>
           ))}
         </nav>
-        {run?.error && (
-          <div role="alert" className="alert">
-            {run.error}
+        {tab === "Verified repair" ? (
+          <div className="controls recorded">
+            <Icon name="clock" size={15} />
+            Recorded run
+          </div>
+        ) : (
+          <div className="controls">
+            <div
+              className={
+                "connection " + (auto && link === "Live feed" ? "online" : "")
+              }
+              role="status"
+            >
+              <span className="dot" />
+              {!auto && link !== "Offline" ? "Feed paused" : link}
+            </div>
+            <button
+              className="square"
+              aria-label={pauseLabel}
+              title={pauseLabel + " · Dashboard only"}
+              onClick={toggle}
+            >
+              <Icon name={auto ? "pause" : "play"} size={16} />
+            </button>
+            <button
+              className="square"
+              aria-label="Refresh"
+              title="Refresh now"
+              disabled={busy}
+              onClick={refresh}
+            >
+              <Icon name="refresh" size={16} />
+            </button>
           </div>
         )}
-        {tab === "Overview" && (
+      </div>
+    </header>
+  );
+}
+
+function Empty({ link }: { link: Connection }) {
+  const ready = link === "Live feed";
+  const titles: Record<Connection, string> = {
+    "Live feed": "Waiting for a patrol",
+    Offline: "Dashboard offline",
+    Connecting: "Connecting to Cloak…",
+  };
+  return (
+    <section className="shift blank">
+      <div className="watch" aria-hidden="true" />
+      <div className="eyebrow">
+        <Icon name="moon" />
+        Night patrol
+      </div>
+      <h1>{titles[link]}</h1>
+      {ready && (
+        <>
+          <p>
+            Start the patrol in a separate terminal from the project folder.
+          </p>
+          <code>npm run patrol -- --run --hours 6 --interval-minutes 15</code>
+        </>
+      )}
+    </section>
+  );
+}
+
+export function DashboardView({
+  feed,
+  now,
+  initialTab,
+}: {
+  feed: Feed;
+  now: number;
+  initialTab?: Tab;
+}) {
+  const [tab, setTab] = useState<Tab>(initialTab ?? currentTab);
+  useEffect(() => {
+    const update = () => {
+      setTab(currentTab());
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener("hashchange", update);
+    return () => window.removeEventListener("hashchange", update);
+  }, []);
+  const {
+    data: { run, logs },
+    auto,
+    link,
+    at,
+  } = feed;
+  const frozen = !auto || link === "Offline";
+  return (
+    <>
+      <Header feed={feed} tab={tab} select={navigate} />
+      <main className="wrap">
+        {frozen && tab !== "Verified repair" && (
+          <div className="notice" role="status">
+            <Icon name="alert" />
+            {link === "Offline"
+              ? "Connection interrupted. Refresh to reconnect."
+              : "Feed paused. This only pauses dashboard updates."}
+            {at > 0 && " Showing data from " + clock(at) + "."}
+          </div>
+        )}
+        {tab === "Verified repair" ? (
+          <VerifiedRepair />
+        ) : run ? (
           <>
-            <div className="metrics">
-              {tiles.map(([label, value]) => (
-                <article key={String(label)}>
-                  <p>{label}</p>
-                  <strong className={value == null ? "pending-value" : ""}>
-                    {value ?? "—"}
-                  </strong>
-                </article>
-              ))}
-            </div>
-            <div className="panels">
-              <section className="panel pipeline">
-                <div className="panelhead">
-                  <h2>Agent workflow</h2>
-                  <span className="progress">
-                    <span className="progress-segments" aria-hidden="true">
-                      {steps.map((step, i) => (
-                        <i key={step} className={i < done ? "filled" : ""} />
-                      ))}
-                    </span>
-                    {done}/{steps.length} complete
-                  </span>
-                </div>
-                <ol>
-                  {steps.map((s, i) => {
-                    const active = Boolean(
-                      run &&
-                        run.phase === "running" &&
-                        !run.error &&
-                        run.next === i + 1,
-                    );
-                    return (
-                      <li
-                        key={s}
-                        className={active ? "active" : i < done ? "done" : ""}
-                      >
-                        <span className="node" aria-hidden="true">
-                          {i < done ? "✓" : i + 1}
-                        </span>
-                        <div>
-                          <b>{s}</b>
-                          <p>{roles[i]}</p>
-                        </div>
-                        <small>
-                          {i < done ? (
-                            <time
-                              dateTime={run!.completed[i]}
-                              aria-label={
-                                "Completed at " + fmt(run!.completed[i])
-                              }
-                            >
-                              {fmt(run!.completed[i])}
-                            </time>
-                          ) : active ? (
-                            "In progress"
-                          ) : (
-                            "Queued"
-                          )}
-                        </small>
-                      </li>
-                    );
-                  })}
-                </ol>
-              </section>
-              <section className="panel">
-                <div className="panelhead">
-                  <h2>Patrol details</h2>
-                </div>
-                <dl>
-                  {[
-                    ["Project", run?.project],
-                    ["Started", run ? fmt(run.started) : undefined],
-                    ["Cycle", run?.cycle],
-                    ["Base revision", run?.revision.slice(0, 10)],
-                    ["Patch", run?.patch?.state],
-                    ["Tests", run?.tests?.state],
-                    ["Candidate gate", run?.gate?.state],
-                  ].map(([k, v]) => (
-                    <div key={k}>
-                      <dt>{k}</dt>
-                      <dd className={v == null ? "pending-value" : ""}>
-                        {v ?? "—"}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-              </section>
-            </div>
+            <Project run={run} />
+            {tab === "Overview" && (
+              <Overview
+                run={run}
+                logs={logs}
+                shift={progress(run, logs, frozen ? at : now)}
+                openActivity={() => navigate("Activity log")}
+              />
+            )}
+            {tab === "Activity log" && <Activity key={run.id} logs={logs} />}
+            {tab === "Morning report" && <Report key={run.id} run={run} />}
+          </>
+        ) : (
+          <>
+            <Empty link={link} />
+            <RepairBanner />
           </>
         )}
-        {tab !== "Handover" && (
-          <section className="panel journal">
-            <div className="panelhead">
-              <h2>{tab === "Activity" ? "Activity log" : "Latest activity"}</h2>
-              <div className="buttons">
-                <button onClick={() => setAuto((on) => !on)}>
-                  {auto ? "Pause feed" : "Resume feed"}
-                </button>
-                <button onClick={() => setTick((t) => t + 1)}>Refresh</button>
-              </div>
-            </div>
-            {tab === "Activity" && (
-              <label className="filter">
-                Filter events
-                <input
-                  type="search"
-                  value={filter}
-                  onChange={(e) => setFilter(e.target.value)}
-                  placeholder="Search messages"
-                />
-              </label>
-            )}
-            {visibleLogs.length ? (
-              <ul>
-                {visibleLogs
-                  .slice()
-                  .reverse()
-                  .map((l, i) => (
-                    <li key={i}>
-                      <time dateTime={l.time}>{fmt(l.time)}</time>
-                      <span>{l.message}</span>
-                    </li>
-                  ))}
-              </ul>
-            ) : (
-              <div className="empty">
-                {data.logs.length ? (
-                  "No events match your search."
-                ) : link === "offline" ? (
-                  "The feed is offline. Refresh to reconnect."
-                ) : !run && link === "live" ? (
-                  <>
-                    Start a patrol from your terminal to see events here.
-                    <code>npm run patrol -- --run</code>
-                  </>
-                ) : (
-                  "Waiting for the first event."
-                )}
-              </div>
-            )}
-          </section>
-        )}
-        {tab === "Handover" && (
-          <section className="panel">
-            <div className="panelhead">
-              <h2>Morning handover</h2>
-              {run?.report && (
-                <a
-                  download="morning-handover.md"
-                  href={
-                    "data:text/markdown;charset=utf-8," +
-                    encodeURIComponent(run.report)
-                  }
-                >
-                  Download report ↓
-                </a>
-              )}
-            </div>
-            {run?.report ? (
-              <>
-                <pre>{run.report}</pre>
-                <p className="delivery">
-                  {run.delivery?.join(" · ") || "Saved locally"}
-                </p>
-              </>
-            ) : (
-              <p className="empty">
-                The Reporter publishes the digest after the quality gate step.
-              </p>
-            )}
-          </section>
-        )}
       </main>
-    </div>
+    </>
   );
+}
+export function Dashboard() {
+  const feed = useFeed();
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    const timer = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(timer);
+  }, []);
+  return <DashboardView feed={feed} now={now} />;
 }

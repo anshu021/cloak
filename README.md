@@ -2,9 +2,29 @@
 
 **sonar-sre-night-patrol** is a local TypeScript patrol for one authorized Git repository. It inspects SonarQube Cloud, delegates a maintainability fix to headless Tirion, tests the candidate in a separate worktree, submits a candidate scan and writes a morning handover. Security hotspots go into the human-review queue. A maintainer decides whether to publish or merge each branch.
 
-## First, open the dashboard
+[Main SonarQube gate](https://sonarcloud.io/dashboard?id=anshu021_cloak) · [GitHub checks](https://github.com/anshu021/cloak/actions/workflows/checks.yml) · [Tirion development](docs/repair/tirion-development.txt) · [Repair evidence](docs/repair/README.md) · [Morning handover](docs/repair/morning-handover.md)
 
-Linux is the operating system running this workspace. Git keeps the project's history so Tirion can make a fix on its own branch. Node.js runs Cloak, and npm starts it. These tools and Tirion are already installed in the prepared Cloak workspace.
+### Try it in two minutes
+
+From a clone of this repository, use Node.js 24.4 or a newer 24.x release. The recorded repair needs no credentials.
+
+```sh
+npm run verify:repair -- --offline
+npm --prefix frontend ci
+npm run dashboard
+```
+
+Open **Verified repair** on the local dashboard. For independent verification, run `npm run verify:repair` from a full clone. It checks the Git history and queries SonarQube for both revisions, the exact candidate gate and the original issue's resolution. Supply a read token in the ignored `.env` if required.
+
+## See a verified repair
+
+On December 23, 2026, Tirion fixed [SonarQube issue S7767](https://sonarcloud.io/project/issues?id=anshu021_cloak-candidate&issues=AaKi-HTUnc3eHZ52ULEs&open=AaKi-HTUnc3eHZ52ULEs) in a controlled integration test. We introduced a test-only percentage helper in an isolated copy of Cloak and ran the existing Omega workflow against the candidate project. The process stopped after the patch. Omega resumed at step 3, all 19 tests passed, and SonarQube closed the issue as **FIXED** on local commit `37dd325`. Both scans passed the quality gate, so we checked the issue's resolution separately.
+
+Open **Verified repair** in the dashboard or follow [the local repair link](http://127.0.0.1:5173/#repair) after starting Vite. Expand **Candidate test results** and **Full event log** to inspect the recorded run. The [downloadable evidence](frontend/verified-repair.json) ships with the dashboard and works without a patrol checkpoint. The live overview and overnight log count only their own patrol activity.
+
+![Cloak showing Tirion's patch, the before and after SonarQube analyses, and Omega resuming before tests](docs/verified-repair.png)
+
+## Open the dashboard
 
 1. In VS Code, choose **File → Open Folder**, select the Cloak project, then choose **Terminal → New Terminal**. The terminal opens in that folder.
 2. Run this command to start the dashboard.
@@ -13,15 +33,20 @@ Linux is the operating system running this workspace. Git keeps the project's hi
    npm run dashboard
    ```
 
-3. Keep that terminal open. Open the **Local** address it prints in your browser, usually `http://127.0.0.1:5173`. When you see **Night patrol** and **Awaiting patrol**, this step is complete. The numbers will appear after the first patrol.
+3. Keep that terminal open. Open the **Local** address it prints in your browser, usually `http://127.0.0.1:5173`. A new workspace shows **Waiting for a patrol**. If a patrol is already running, open the dashboard in a separate terminal and it will pick up the existing checkpoint.
 
-The dashboard runs locally without an account or API key. Press **Ctrl+C** in that terminal when you want to stop it.
+The dashboard is read-only and runs locally without an account or API key. **Pause feed** freezes the display. Press **Ctrl+C** in the dashboard terminal to stop the viewer. The patrol keeps running in its own terminal.
+
+- **Overview** shows the main SonarQube project, base revision, elapsed time, time remaining and next check. Open **Run details** for the full main and candidate keys. Times use the browser’s local timezone.
+- **Agent workflow** shows one check. Expand a step to inspect the decision. A recorded step can be skipped. For example, when no patch was prepared, no candidate tests or scan ran. The shift percentage tracks time. A single check without a scheduled duration uses the fraction of steps recorded.
+- **Activity log** shows the latest events in this patrol, up to 1,200 entries from the last 256 KiB. Search by agent or filter by cycle. Hide heartbeats to see handoffs and checkpoint recovery. The full log stays in `runs/night-shift.log`.
+- **Morning report** totals the available completed checks from the current and up to 100 previous cycles. Choose a cycle for its test and gate evidence. **Full report** downloads the latest saved Markdown handover, including earlier cycle summaries.
 
 **Starting from a fresh copy on another computer?** Open a terminal in its Cloak folder. Install Node.js 24.4 or a newer 24.x release with npm, then run `npm --prefix frontend ci` once before `npm run dashboard`. [Download Node.js](https://nodejs.org/en/download)
 
-## Publish from VS Code and run the first SonarQube Cloud check
+## Configure SonarQube Cloud for your own fork
 
-1. In VS Code, use **File → Open Folder** and select the `cloak` folder. Open **Source Control → Publish to GitHub** (also available in the Command Palette). Sign in, name the repository `sonar-sre-night-patrol`, choose **Public** for the hackathon, and publish `main`. VS Code creates the GitHub repository and pushes your local commit. [VS Code guide](https://code.visualstudio.com/docs/sourcecontrol/github)
+1. Create a GitHub fork and enable GitHub Actions for it.
 2. Sign in to **SonarQube Cloud** with GitHub, grant its GitHub App access to the Cloak repository, and import the project. Choose **GitHub Actions** as the analysis method. If automatic analysis is enabled, turn it off in the Sonar project under **Administration → Analysis Method**. The repository already contains the scan workflow. [SonarQube Cloud onboarding](https://docs.sonarsource.com/sonarqube-cloud/getting-started/github)
 3. Copy the **organization key** and **project key** shown by SonarQube Cloud. Create a Sonar token with **Execute Analysis** permission for that project. In the GitHub repository open **Settings → Secrets and variables → Actions** and add the values below. Use the Sonar token only in the secret field. [Sonar analysis parameters](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/analysis-parameters/parameters-not-settable-in-ui)
 
@@ -34,8 +59,6 @@ The dashboard runs locally without an account or API key. Press **Ctrl+C** in th
 
 4. In GitHub open **Actions → Cloak checks → Run workflow**, select **main**, and run it. The first push can occur before the keys exist. Run the workflow again after step 3 in that case. The **verify** job installs the locked dependencies, runs the tests and builds the dashboard. The **main-quality-gate** job sends the source and test coverage to SonarQube and waits for its verdict.
 5. Open the project's **Overview** in SonarQube Cloud. Confirm that the latest analysis is for the commit on `main`, then read its quality gate and findings. A failed gate gives you findings to work on. The GitHub-hosted scan runs independently of the local patrol and requires no scanner installation on your laptop.
-
-Register your entry separately on the [Night Shift event page](https://www.wemakedevs.org/hackathons/nightshift).
 
 ## Run the live patrol on your machine
 
@@ -58,6 +81,12 @@ It checks Node.js, Git, Tirion and SonarScanner availability, required Sonar set
 
 Preflight does not start Tirion or Ollama model work, send prompts, run a Sonar scan, send webhooks, create `.omega`, or alter checkpoints or patrol evidence. It reads the Tirion build-role model and provider-profile configuration, then checks authentication status for that dynamically selected provider; it reports only whether the check passed and never prints the configuration or authentication response. SonarQube failures are classified into DNS, timeout, authentication, permission, and unavailable-project guidance without displaying sensitive response details.
 
+## Demonstrate crash recovery during a live patrol
+
+After preflight, run `npm run demo:recovery` in another terminal. This command clones the local committed HEAD into a temporary directory, reads live SonarQube data and exits the child process before step 3. Press Enter to resume in a fresh process. The script checks that the patrol ID and first two completion timestamps were preserved and that each step started exactly once. It prints the directory containing its own log and checkpoint. Use `-- --auto` for noninteractive verification.
+
+This exercise disables patch attempts and webhook delivery. Tests and candidate scanning are skipped when there is no patch. The [recorded repair](docs/repair/README.md) shows a separate run that exercised both. The overnight patrol keeps its own writer lock and checkpoint.
+
 ## Run a patrol
 
 ```sh
@@ -68,6 +97,12 @@ npm run patrol -- --run --hours 6 --interval-minutes 15
 ```
 
 A bare run completes one five-step cycle. Run the crash exercise and the overnight evidence run separately. An incomplete checkpoint takes precedence over a fresh start. `--resume` on a completed patrol reports completion. A new `--run` after completion starts a new run ID. The writer lock exits with code 75 if another patrol is active. Keep the laptop awake and connected to power throughout a six-hour scheduled run.
+
+### Verify the overnight log
+
+Run `npm run verify:shift` to see elapsed time between logged events, handovers, heartbeats and the longest gap for the latest run. Use `-- --run <patrol-id>` to select an earlier run. A check in progress returns exit code 2.
+
+Run `npm run verify:shift -- --wait` in a second terminal to watch the current run and export its original lines to `runs/submission/<patrol-id>/night-shift.log` after completion. Use `-- --export` for an already completed run. The exporter requires six hours, multiple complete cycles in order, heartbeats and no gaps over two minutes. The gap limit is a conservative local check. Review any interruptions or unusually long steps in the source log. To check a shared file, run `npm run verify:shift -- --file /path/to/night-shift.log`.
 
 ### Limit Tirion usage
 
@@ -109,4 +144,4 @@ The live runner uses Linux, Git, `/usr/bin/flock` (prevents two patrols running 
 
 For entry, record authentic development with Tirion, the agents executing on Omega, the crash and restart, the main project's passing quality gate, and a genuine uninterrupted run of at least six hours. Include a public repo and license, a SonarQube link, reviewed log, feedback form and a demo video of at most three minutes. The event deadline is December 23, 2026 at 11:59 PM IST. [Official rules](https://www.wemakedevs.org/hackathons/nightshift/rules)
 
-**Tool disclosure.** Codex authored the initial scaffold and adapter tests. The repository integrates headless Tirion for actual patch generation. Document subsequent Tirion-authored implementation and retain its authentic development evidence. Local test fixtures, generated text and planned integrations are distinct from an actual Tirion build session or an event-compliant overnight run.
+**Tool disclosure.** Tirion built the [preflight checker](https://github.com/anshu021/cloak/blob/3060c9407b1e7781ddd9455e0808900749e3561c/src/preflight.ts), contributed preflight tests and generated the patch in the controlled repair. Codex authored the initial scaffold and adapter tests, updated the preflight lookup, built the dashboard and its tests, ran the isolated verification and added the recovery and evidence scripts.

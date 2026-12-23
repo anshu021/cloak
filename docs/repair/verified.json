@@ -1,0 +1,26 @@
+{
+  "project": "anshu021_cloak-candidate",
+  "revision": "37dd325aa580fe1ebc46ea82a23e52d7abeacff5",
+  "id": "56750a76-2045-4626-9143-0af03530bb6b",
+  "records": [
+    {
+      "key": "AaKi-HTUnc3eHZ52ULEs",
+      "rule": "typescript:S7767",
+      "status": "CLOSED",
+      "resolution": "FIXED",
+      "component": "anshu021_cloak-candidate:src/shift-progress.ts"
+    }
+  ],
+  "after": {
+    "issues": [],
+    "issueTotal": 0,
+    "hotspotTotal": 0,
+    "hotspots": [],
+    "mainGate": "OK",
+    "metrics": {
+      "coverage": "80.0",
+      "duplicated_lines_density": "0.0",
+      "ncloc": "2379"
+    }
+  }
+}

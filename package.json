@@ -9,15 +9,18 @@
     "node": ">=24.4.0"
   },
   "scripts": {
+    "demo:recovery": "node --env-file-if-exists=.env scripts/recovery.mjs",
+    "verify:repair": "node --env-file-if-exists=.env docs/repair/verify.mjs",
+    "verify:shift": "node scripts/shift.mjs",
     "patrol": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env index.ts",
     "preflight": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/preflight.ts",
-    "test": "node --experimental-test-isolation=none --test tests/*.test.ts",
+    "test": "node --experimental-test-isolation=none --test tests/*.test.ts tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
     "dashboard": "npm --prefix frontend run dev",
     "build": "npm --prefix frontend run build",
     "dashboard:serve": "npm --prefix frontend run preview",
     "test:omega": "node --experimental-test-isolation=none --test tests/integration/omega.test.ts",
-    "test:coverage": "mkdir -p coverage && node --experimental-test-isolation=none --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test-coverage-include='src/**/*.ts' --test tests/*.test.ts"
+    "test:coverage": "mkdir -p coverage && node --experimental-test-isolation=none --experimental-test-coverage --enable-source-maps --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test-coverage-include='src/**/*.ts' --test-coverage-include='frontend/*.ts' --test-coverage-include='frontend/*.tsx' --test tests/*.test.ts tests/*.test.mjs"
   },
   "dependencies": {
     "@future-agi/omega-core": "^1.5.0",

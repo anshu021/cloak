@@ -1,0 +1,30 @@
+diff --git a/src/shift-progress.ts b/src/shift-progress.ts
+new file mode 100644
+index 0000000..134f16a
+--- /dev/null
++++ b/src/shift-progress.ts
+@@ -0,0 +1,6 @@
++// Controlled integration test only. This file is absent from Cloak main.
++export function wholePercent(done: number, total: number): number {
++  if (total <= 0) return 0;
++  const percent = Math.min(100, Math.max(0, done / total * 100));
++  return ~~percent;
++}
+diff --git a/tests/shift-progress.test.ts b/tests/shift-progress.test.ts
+new file mode 100644
+index 0000000..34d1c6e
+--- /dev/null
++++ b/tests/shift-progress.test.ts
+@@ -0,0 +1,12 @@
++import { test } from "node:test";
++import assert from "node:assert/strict";
++import { wholePercent } from "../src/shift-progress.ts";
++
++test("controlled repair preserves whole percentages for partial and completed shifts", () => {
++  assert.equal(wholePercent(1, 3), 33);
++  assert.equal(wholePercent(2, 3), 66);
++  assert.equal(wholePercent(1, 1), 100);
++  assert.equal(wholePercent(5, 4), 100);
++  assert.equal(wholePercent(-1, 5), 0);
++  assert.equal(wholePercent(1, 0), 0);
++});
